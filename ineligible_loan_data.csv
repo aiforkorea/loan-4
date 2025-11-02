@@ -1,0 +1,982 @@
+base_ym,applicant_id,gender,married,family_dependents,education,self_employed,applicant_income,coapplicant_income,loan_amount_term,credit_history,property_area,loan_status
+2023-0601,LP001002,Male,No,0,Graduate,No,5849,0,360.0,1,Urban,Creditworthy
+2023-0601,LP001003,Male,Yes,1,Graduate,No,4583,1508,360.0,1,Rural,Loan Default
+2023-0601,LP001005,Male,Yes,0,Graduate,Yes,3000,0,360.0,1,Urban,Creditworthy
+2023-0601,LP001006,Male,Yes,0,Not Graduate,No,2583,2358,360.0,1,Urban,Creditworthy
+2023-0601,LP001008,Male,No,0,Graduate,No,6000,0,360.0,1,Urban,Creditworthy
+2023-0602,LP001011,Male,Yes,2,Graduate,Yes,5417,4196,360.0,1,Urban,Creditworthy
+2023-0602,LP001013,Male,Yes,0,Not Graduate,No,2333,1516,360.0,1,Urban,Creditworthy
+2023-0602,LP001014,Male,Yes,3+,Graduate,No,3036,2504,360.0,0,Semiurban,Creditworthy
+2023-0602,LP001015,Male,Yes,0,Graduate,No,5720,0,360.0,1,Urban,Creditworthy
+2023-0602,LP001018,Male,Yes,2,Graduate,No,4006,1526,360.0,1,Urban,Creditworthy
+2023-0603,LP001020,Male,Yes,1,Graduate,No,12841,10968,360.0,1,Semiurban,Loan Default
+2023-0603,LP001022,Male,Yes,1,Graduate,No,3076,1500,360.0,1,Urban,Creditworthy
+2023-0603,LP001024,Male,Yes,2,Graduate,No,3200,700,360.0,1,Urban,Creditworthy
+2023-0603,LP001027,Male,Yes,2,Graduate,No,2500,1840,360.0,1,Urban,Creditworthy
+2023-0603,LP001028,Male,Yes,2,Graduate,No,3073,8106,360.0,1,Urban,Creditworthy
+2023-0604,LP001029,Male,No,0,Graduate,No,1853,2840,360.0,1,Rural,Loan Default
+2023-0604,LP001030,Male,Yes,2,Graduate,No,1299,1086,120.0,1,Urban,Creditworthy
+2023-0604,LP001031,Male,Yes,2,Graduate,No,5000,1800,360.0,1,Urban,Creditworthy
+2023-0604,LP001032,Male,No,0,Graduate,No,4950,0,360.0,1,Urban,Creditworthy
+2023-0604,LP001034,Male,No,1,Not Graduate,No,3596,0,240.0,1,Urban,Creditworthy
+2023-0604,LP001035,Male,Yes,2,Graduate,No,2340,2546,360.0,1,Urban,Creditworthy
+2023-0605,LP001036,Female,No,0,Graduate,No,3510,0,360.0,0,Urban,Loan Default
+2023-0605,LP001038,Male,Yes,0,Not Graduate,No,4887,0,360.0,1,Rural,Loan Default
+2023-0605,LP001041,Male,Yes,0,Graduate,No,2600,3500,,1,Urban,Creditworthy
+2023-0605,LP001043,Male,Yes,0,Not Graduate,No,7660,0,360.0,0,Urban,Loan Default
+2023-0605,LP001046,Male,Yes,1,Graduate,No,5955,5625,360.0,1,Urban,Creditworthy
+2023-0606,LP001047,Male,Yes,0,Not Graduate,No,2600,1911,360.0,0,Semiurban,Loan Default
+2023-0606,LP001050,Male,Yes,2,Not Graduate,No,3365,1917,360.0,0,Rural,Loan Default
+2023-0606,LP001051,Male,No,0,Not Graduate,No,3276,0,360.0,1,Urban,Creditworthy
+2023-0606,LP001052,Male,Yes,1,Graduate,Yes,3717,2925,360.0,0,Semiurban,Loan Default
+2023-0606,LP001054,Male,Yes,0,Not Graduate,Yes,2165,3422,360.0,1,Urban,Creditworthy
+2023-0606,LP001055,Female,No,1,Not Graduate,No,2226,0,360.0,1,Semiurban,Creditworthy
+2023-0607,LP001056,Male,Yes,2,Not Graduate,No,3881,0,360.0,0,Rural,Loan Default
+2023-0607,LP001059,Male,Yes,2,Graduate,Yes,13633,0,240.0,1,Urban,Creditworthy
+2023-0607,LP001066,Male,Yes,0,Graduate,Yes,9560,0,360.0,1,Semiurban,Creditworthy
+2023-0607,LP001067,Male,No,0,Not Graduate,No,2400,2400,360.0,1,Semiurban,Creditworthy
+2023-0607,LP001068,Male,Yes,0,Graduate,No,2799,2253,360.0,1,Semiurban,Creditworthy
+2023-0608,LP001073,Male,Yes,2,Not Graduate,No,4226,1040,360.0,1,Urban,Creditworthy
+2023-0608,LP001078,Male,No,0,Not Graduate,No,3091,0,360.0,1,Urban,Creditworthy
+2023-0608,LP001082,Male,Yes,1,Graduate,Yes,2185,1516,360.0,1,Semiurban,Creditworthy
+2023-0608,LP001083,Male,No,3+,Graduate,No,4166,0,180.0,1,Urban,Creditworthy
+2023-0608,LP001086,Male,No,0,Not Graduate,No,1442,0,360.0,1,Urban,Loan Default
+2023-0609,LP001087,Female,No,2,Graduate,No,3750,2083,360.0,1,Semiurban,Creditworthy
+2023-0609,LP001091,Male,Yes,1,Graduate,Yes,4166,3369,360.0,0,Urban,Loan Default
+2023-0609,LP001094,Male,Yes,2,Graduate,Yes,12173,0,360.0,0,Semiurban,Loan Default
+2023-0609,LP001095,Male,No,0,Graduate,No,3167,0,360.0,1,Urban,Creditworthy
+2023-0609,LP001096,Female,No,0,Graduate,No,4666,0,360.0,1,Semiurban,Creditworthy
+2023-0609,LP001097,Male,No,1,Graduate,Yes,4692,0,360.0,1,Rural,Loan Default
+2023-0610,LP001098,Male,Yes,0,Graduate,No,3500,1667,360.0,1,Semiurban,Creditworthy
+2023-0610,LP001099,Male,No,1,Graduate,No,5667,0,360.0,1,Urban,Creditworthy
+2023-0610,LP001100,Male,No,3+,Graduate,No,12500,3000,360.0,1,Rural,Loan Default
+2023-0610,LP001105,Male,Yes,2,Graduate,No,4583,2916,360.0,1,Urban,Creditworthy
+2023-0610,LP001106,Male,Yes,0,Graduate,No,2275,2067,360.0,1,Urban,Creditworthy
+2023-0611,LP001107,Male,Yes,3+,Graduate,No,3786,333,360.0,1,Semiurban,Creditworthy
+2023-0611,LP001108,Male,Yes,0,Graduate,No,9226,7916,360.0,1,Urban,Creditworthy
+2023-0611,LP001109,Male,Yes,0,Graduate,No,1828,1330,,0,Urban,Loan Default
+2023-0611,LP001112,Female,Yes,0,Graduate,No,3667,1459,360.0,1,Semiurban,Creditworthy
+2023-0611,LP001114,Male,No,0,Graduate,No,4166,7210,360.0,1,Urban,Creditworthy
+2023-0612,LP001115,Male,No,0,Graduate,No,1300,3470,180.0,1,Semiurban,Creditworthy
+2023-0612,LP001116,Male,No,0,Not Graduate,No,3748,1668,360.0,1,Semiurban,Creditworthy
+2023-0612,LP001119,Male,No,0,Graduate,No,3600,0,360.0,1,Urban,Creditworthy
+2023-0612,LP001120,Male,No,0,Graduate,No,1800,1213,360.0,1,Urban,Creditworthy
+2023-0612,LP001121,Male,Yes,1,Not Graduate,No,1888,1620,360.0,1,Urban,Creditworthy
+2023-0613,LP001123,Male,Yes,0,Graduate,No,2400,0,360.0,1,Urban,Creditworthy
+2023-0613,LP001124,Female,No,3+,Not Graduate,No,2083,0,180.0,1,Urban,Creditworthy
+2023-0613,LP001128,Female,No,0,Graduate,No,3909,0,360.0,1,Urban,Creditworthy
+2023-0613,LP001131,Male,Yes,0,Graduate,No,3941,2336,360.0,1,Semiurban,Creditworthy
+2023-0613,LP001135,Female,No,0,Not Graduate,No,3765,0,360.0,1,Urban,Creditworthy
+2023-0614,LP001136,Male,Yes,0,Not Graduate,Yes,4695,0,,1,Urban,Creditworthy
+2023-0614,LP001137,Female,No,0,Graduate,No,3410,0,,1,Urban,Creditworthy
+2023-0614,LP001138,Male,Yes,1,Graduate,No,5649,0,360.0,1,Urban,Creditworthy
+2023-0614,LP001144,Male,Yes,0,Graduate,No,5821,0,360.0,1,Urban,Creditworthy
+2023-0614,LP001146,Female,Yes,0,Graduate,No,2645,3440,360.0,0,Urban,Loan Default
+2023-0614,LP001149,Male,Yes,0,Graduate,No,5400,4380,360.0,1,Urban,Creditworthy
+2023-0615,LP001151,Female,No,0,Graduate,No,4000,2275,360.0,1,Semiurban,Creditworthy
+2023-0615,LP001153,Male,No,0,Graduate,No,0,24000,360.0,0,Rural,Loan Default
+2023-0615,LP001155,Female,Yes,0,Not Graduate,No,1928,1644,360.0,1,Semiurban,Creditworthy
+2023-0615,LP001157,Female,No,0,Graduate,No,3086,0,360.0,1,Semiurban,Creditworthy
+2023-0615,LP001163,Male,Yes,2,Graduate,No,4363,1250,360.0,0,Urban,Creditworthy
+2023-0615,LP001164,Female,No,0,Graduate,No,4230,0,360.0,1,Semiurban,Creditworthy
+2023-0616,LP001169,Male,Yes,0,Graduate,No,7500,3750,360.0,1,Urban,Creditworthy
+2023-0616,LP001174,Male,Yes,0,Graduate,No,3772,833,360.0,0,Semiurban,Creditworthy
+2023-0616,LP001176,Male,No,0,Graduate,No,2942,2382,180.0,1,Urban,Creditworthy
+2023-0616,LP001177,Female,No,0,Not Graduate,No,2478,0,360.0,1,Semiurban,Creditworthy
+2023-0616,LP001179,Male,Yes,2,Graduate,No,4616,0,360.0,1,Urban,Creditworthy
+2023-0616,LP001183,Male,Yes,2,Graduate,No,6250,820,360.0,1,Urban,Creditworthy
+2023-0617,LP001185,Male,No,0,Graduate,No,3268,1683,360.0,1,Semiurban,Creditworthy
+2023-0617,LP001186,Female,Yes,1,Graduate,Yes,11500,0,360.0,0,Urban,Loan Default
+2023-0617,LP001187,Male,Yes,0,Graduate,No,2783,2708,360.0,1,Urban,Creditworthy
+2023-0617,LP001190,Male,Yes,0,Graduate,No,2740,1541,360.0,1,Urban,Creditworthy
+2023-0617,LP001194,Male,Yes,2,Graduate,No,2708,1167,360.0,1,Semiurban,Creditworthy
+2023-0618,LP001195,Male,Yes,0,Graduate,No,2132,1591,360.0,1,Semiurban,Creditworthy
+2023-0618,LP001197,Male,Yes,0,Graduate,No,3366,2200,360.0,1,Rural,Loan Default
+2023-0618,LP001198,Male,Yes,1,Graduate,No,8080,2250,360.0,1,Urban,Creditworthy
+2023-0618,LP001199,Male,Yes,2,Not Graduate,No,3357,2859,360.0,1,Urban,Creditworthy
+2023-0618,LP001203,Male,No,0,Graduate,No,3150,0,360.0,0,Semiurban,Loan Default
+2023-0619,LP001205,Male,Yes,0,Graduate,No,2500,3796,360.0,1,Urban,Creditworthy
+2023-0619,LP001206,Male,Yes,3+,Graduate,No,3029,0,360.0,1,Urban,Creditworthy
+2023-0619,LP001207,Male,Yes,0,Not Graduate,Yes,2609,3449,180.0,0,Rural,Loan Default
+2023-0619,LP001208,Male,Yes,2,Graduate,Yes,7350,4029,180.0,1,Urban,Creditworthy
+2023-0619,LP001210,Male,Yes,0,Graduate,Yes,2267,2792,360.0,1,Urban,Creditworthy
+2023-0619,LP001211,Male,No,0,Graduate,Yes,5833,0,360.0,1,Urban,Creditworthy
+2023-0620,LP001213,Male,Yes,1,Graduate,No,4945,0,360.0,0,Rural,Creditworthy
+2023-0620,LP001219,Male,No,0,Graduate,No,3643,1963,360.0,1,Urban,Creditworthy
+2023-0620,LP001220,Male,Yes,0,Graduate,No,5629,818,360.0,1,Urban,Creditworthy
+2023-0620,LP001221,Female,No,0,Graduate,No,3644,0,360.0,1,Urban,Creditworthy
+2023-0620,LP001222,Female,No,0,Graduate,No,4166,0,360.0,0,Semiurban,Loan Default
+2023-0621,LP001225,Male,Yes,0,Graduate,No,5726,4595,360.0,1,Semiurban,Creditworthy
+2023-0621,LP001226,Male,Yes,0,Not Graduate,No,1750,2024,360.0,1,Semiurban,Creditworthy
+2023-0621,LP001228,Male,No,0,Not Graduate,No,3200,2254,180.0,0,Urban,Loan Default
+2023-0621,LP001230,Male,No,0,Graduate,No,6500,2600,360.0,1,Semiurban,Creditworthy
+2023-0621,LP001231,Female,No,0,Graduate,No,3666,0,360.0,1,Urban,Creditworthy
+2023-0622,LP001232,Male,Yes,0,Graduate,No,4260,3900,,0,Urban,Creditworthy
+2023-0622,LP001233,Male,Yes,1,Graduate,No,10750,0,360.0,1,Urban,Creditworthy
+2023-0622,LP001237,Male,Yes,0,Not Graduate,No,4163,1475,360.0,1,Urban,Creditworthy
+2023-0622,LP001238,Male,Yes,3+,Not Graduate,Yes,7100,0,60.0,1,Urban,Creditworthy
+2023-0622,LP001241,Female,No,0,Graduate,No,4300,0,360.0,0,Semiurban,Loan Default
+2023-0623,LP001242,Male,No,0,Not Graduate,No,2356,1902,360.0,1,Semiurban,Creditworthy
+2023-0623,LP001243,Male,Yes,0,Graduate,No,3208,3066,360.0,1,Urban,Creditworthy
+2023-0623,LP001245,Male,Yes,2,Not Graduate,Yes,1875,1875,360.0,1,Semiurban,Creditworthy
+2023-0623,LP001248,Male,No,0,Graduate,No,3500,0,300.0,1,Semiurban,Creditworthy
+2023-0623,LP001250,Male,Yes,3+,Not Graduate,No,4755,0,,0,Semiurban,Loan Default
+2023-0624,LP001253,Male,Yes,3+,Graduate,Yes,5266,1774,360.0,1,Semiurban,Creditworthy
+2023-0624,LP001255,Male,No,0,Graduate,No,3750,0,480.0,1,Urban,Loan Default
+2023-0624,LP001256,Male,No,0,Graduate,No,3750,4750,360.0,1,Urban,Loan Default
+2023-0624,LP001259,Male,Yes,1,Graduate,Yes,1000,3022,360.0,1,Urban,Loan Default
+2023-0624,LP001263,Male,Yes,3+,Graduate,No,3167,4000,300.0,0,Semiurban,Creditworthy
+2023-0624,LP001264,Male,Yes,3+,Not Graduate,Yes,3333,2166,360.0,1,Semiurban,Creditworthy
+2023-0625,LP001265,Female,No,0,Graduate,No,3846,0,360.0,1,Semiurban,Creditworthy
+2023-0625,LP001266,Male,Yes,1,Graduate,Yes,2395,0,360.0,1,Semiurban,Creditworthy
+2023-0625,LP001267,Female,Yes,2,Graduate,No,1378,1881,360.0,1,Urban,Loan Default
+2023-0625,LP001268,Male,No,0,Graduate,No,6792,3338,,1,Urban,Creditworthy
+2023-0625,LP001270,Male,Yes,3+,Not Graduate,Yes,8000,250,360.0,1,Semiurban,Creditworthy
+2023-0626,LP001273,Male,Yes,0,Graduate,No,6000,2250,360.0,0,Semiurban,Creditworthy
+2023-0626,LP001275,Male,Yes,1,Graduate,No,3988,0,240.0,1,Urban,Creditworthy
+2023-0626,LP001279,Male,No,0,Graduate,No,2366,2531,360.0,1,Semiurban,Creditworthy
+2023-0626,LP001280,Male,Yes,2,Not Graduate,No,3333,2000,360.0,0,Semiurban,Creditworthy
+2023-0626,LP001282,Male,Yes,0,Graduate,No,2500,2118,360.0,1,Semiurban,Creditworthy
+2023-0626,LP001284,Male,Yes,1,Graduate,No,2419,1707,360.0,1,Urban,Creditworthy
+2023-0627,LP001287,Male,Yes,3+,Not Graduate,No,3500,833,360.0,1,Semiurban,Creditworthy
+2023-0627,LP001289,Male,No,0,Graduate,No,8566,0,360.0,1,Urban,Creditworthy
+2023-0627,LP001291,Male,Yes,1,Graduate,No,3500,3077,360.0,1,Semiurban,Creditworthy
+2023-0627,LP001298,Male,Yes,2,Graduate,No,4116,1000,180.0,1,Urban,Creditworthy
+2023-0627,LP001310,Male,Yes,0,Graduate,No,5695,4167,360.0,1,Semiurban,Creditworthy
+2023-0628,LP001312,Male,Yes,0,Not Graduate,Yes,5293,0,360.0,1,Urban,Creditworthy
+2023-0628,LP001313,Male,No,0,Graduate,No,2750,0,360.0,0,Urban,Loan Default
+2023-0628,LP001316,Male,Yes,0,Graduate,No,2958,2900,360.0,1,Semiurban,Creditworthy
+2023-0628,LP001317,Female,No,0,Not Graduate,No,4402,0,360.0,1,Rural,Creditworthy
+2023-0628,LP001318,Male,Yes,2,Graduate,No,6250,5654,180.0,1,Semiurban,Creditworthy
+2023-0629,LP001319,Male,Yes,2,Not Graduate,No,3273,1820,360.0,1,Urban,Creditworthy
+2023-0629,LP001321,Male,Yes,2,Graduate,No,3613,3539,180.0,1,Semiurban,Creditworthy
+2023-0629,LP001322,Male,No,0,Graduate,No,4133,0,360.0,1,Semiurban,Creditworthy
+2023-0629,LP001323,Female,Yes,2,Graduate,No,2779,3664,360.0,0,Semiurban,Loan Default
+2023-0629,LP001324,Male,Yes,3+,Graduate,No,4720,0,180.0,1,Semiurban,Creditworthy
+2023-0629,LP001325,Male,No,0,Not Graduate,No,3620,0,120.0,1,Semiurban,Creditworthy
+2023-0630,LP001326,Male,No,0,Graduate,Yes,6782,0,360.0,0,Urban,Loan Default
+2023-0630,LP001327,Female,Yes,0,Graduate,No,2484,2302,360.0,1,Semiurban,Creditworthy
+2023-0630,LP001332,Male,Yes,0,Not Graduate,No,2415,1721,360.0,1,Semiurban,Creditworthy
+2023-0630,LP001333,Male,Yes,0,Graduate,No,1977,997,360.0,1,Semiurban,Creditworthy
+2023-0630,LP001334,Male,Yes,0,Not Graduate,No,4188,0,180.0,1,Semiurban,Creditworthy
+2023-0630,LP001335,Male,Yes,0,Graduate,Yes,7016,292,360.0,1,Urban,Creditworthy
+2023-0701,LP001338,Female,No,2,Graduate,No,4968,0,360.0,1,Semiurban,Creditworthy
+2023-0701,LP001343,Male,Yes,0,Graduate,No,1759,3541,360.0,1,Semiurban,Creditworthy
+2023-0701,LP001345,Male,Yes,2,Not Graduate,No,4288,3263,180.0,1,Urban,Creditworthy
+2023-0701,LP001347,Female,No,0,Graduate,No,2101,1500,360.0,0,Rural,Loan Default
+2023-0701,LP001348,Male,Yes,3+,Not Graduate,No,4490,0,360.0,1,Urban,Creditworthy
+2023-0702,LP001349,Male,No,0,Graduate,No,4843,3806,360.0,1,Semiurban,Creditworthy
+2023-0702,LP001350,Male,Yes,0,Graduate,No,13650,0,360.0,1,Urban,Creditworthy
+2023-0702,LP001351,Male,Yes,0,Graduate,No,2917,3583,360.0,1,Semiurban,Creditworthy
+2023-0702,LP001352,Male,Yes,0,Not Graduate,No,4700,0,360.0,0,Semiurban,Loan Default
+2023-0702,LP001356,Male,Yes,0,Graduate,No,4652,3583,360.0,1,Semiurban,Creditworthy
+2023-0703,LP001357,Male,Yes,0,Graduate,No,3816,754,360.0,1,Urban,Creditworthy
+2023-0703,LP001358,Male,Yes,0,Graduate,No,3445,0,360.0,0,Semiurban,Loan Default
+2023-0703,LP001359,Male,Yes,0,Graduate,No,7666,0,360.0,1,Semiurban,Creditworthy
+2023-0703,LP001361,Male,Yes,0,Graduate,No,2458,5105,360.0,0,Rural,Creditworthy
+2023-0703,LP001366,Female,No,0,Graduate,No,3250,0,360.0,1,Semiurban,Creditworthy
+2023-0704,LP001367,Male,Yes,1,Graduate,No,3052,1030,360.0,1,Urban,Creditworthy
+2023-0704,LP001368,Male,No,0,Graduate,No,4463,0,360.0,1,Semiurban,Creditworthy
+2023-0704,LP001369,Male,Yes,2,Graduate,No,11417,1126,360.0,1,Urban,Creditworthy
+2023-0704,LP001370,Male,No,0,Not Graduate,Yes,7333,0,360.0,1,Rural,Loan Default
+2023-0704,LP001375,Male,Yes,1,Graduate,Yes,4083,1775,60.0,1,Urban,Creditworthy
+2023-0704,LP001379,Male,Yes,2,Graduate,No,3800,3600,360.0,0,Urban,Creditworthy
+2023-0705,LP001380,Male,Yes,0,Graduate,Yes,3900,2094,360.0,1,Rural,Creditworthy
+2023-0705,LP001384,Male,Yes,3+,Not Graduate,No,2071,754,480.0,1,Semiurban,Creditworthy
+2023-0705,LP001385,Male,No,0,Graduate,No,5316,0,360.0,1,Urban,Creditworthy
+2023-0705,LP001386,Male,Yes,0,Not Graduate,No,4750,3583,360.0,1,Semiurban,Creditworthy
+2023-0705,LP001387,Female,Yes,0,Graduate,No,2929,2333,360.0,1,Semiurban,Creditworthy
+2023-0706,LP001391,Male,Yes,0,Not Graduate,No,3572,4114,,0,Rural,Loan Default
+2023-0706,LP001392,Female,No,1,Graduate,Yes,7451,0,360.0,1,Semiurban,Creditworthy
+2023-0706,LP001398,Male,No,0,Graduate,Yes,5050,0,360.0,1,Semiurban,Creditworthy
+2023-0706,LP001400,Male,No,0,Graduate,No,3583,3435,360.0,1,Urban,Creditworthy
+2023-0706,LP001401,Male,Yes,1,Graduate,No,14583,0,180.0,1,Rural,Creditworthy
+2023-0706,LP001404,Female,Yes,0,Graduate,No,3167,2283,360.0,1,Semiurban,Creditworthy
+2023-0707,LP001405,Male,Yes,1,Graduate,No,2214,1398,360.0,0,Urban,Creditworthy
+2023-0707,LP001407,Male,Yes,0,Graduate,No,3189,2367,360.0,1,Urban,Creditworthy
+2023-0707,LP001413,Male,No,0,Graduate,Yes,6356,0,360.0,1,Rural,Creditworthy
+2023-0707,LP001415,Male,Yes,1,Graduate,No,3413,4053,360.0,1,Semiurban,Creditworthy
+2023-0707,LP001419,Female,Yes,0,Graduate,No,7950,0,360.0,1,Urban,Creditworthy
+2023-0708,LP001420,Male,Yes,3+,Graduate,No,3829,1103,360.0,0,Urban,Creditworthy
+2023-0708,LP001421,Male,Yes,0,Graduate,No,5568,2142,360.0,1,Rural,Loan Default
+2023-0708,LP001422,Female,No,0,Graduate,No,10408,0,360.0,1,Urban,Creditworthy
+2023-0708,LP001426,Male,Yes,0,Graduate,No,5667,2667,360.0,1,Rural,Creditworthy
+2023-0708,LP001428,Male,Yes,3+,Graduate,No,72529,0,360.0,1,Urban,Creditworthy
+2023-0709,LP001430,Female,No,0,Graduate,No,4166,0,360.0,1,Semiurban,Creditworthy
+2023-0709,LP001431,Female,No,0,Graduate,No,2137,8980,360.0,0,Semiurban,Creditworthy
+2023-0709,LP001432,Male,Yes,2,Graduate,No,2957,0,360.0,1,Semiurban,Creditworthy
+2023-0709,LP001439,Male,Yes,0,Not Graduate,No,4300,2014,360.0,1,Rural,Creditworthy
+2023-0709,LP001443,Female,No,0,Graduate,No,3692,0,360.0,0,Rural,Creditworthy
+2023-0709,LP001445,Male,Yes,2,Not Graduate,No,4136,0,480.0,0,Rural,Loan Default
+2023-0710,LP001446,Male,Yes,0,Graduate,No,8449,0,360.0,1,Rural,Creditworthy
+2023-0710,LP001448,Male,Yes,3+,Graduate,No,23803,0,360.0,1,Rural,Creditworthy
+2023-0710,LP001449,Male,No,0,Graduate,No,3865,1640,360.0,1,Rural,Creditworthy
+2023-0710,LP001450,Male,Yes,0,Graduate,No,4456,0,180.0,0,Semiurban,Loan Default
+2023-0710,LP001451,Male,Yes,1,Graduate,Yes,10513,3850,180.0,0,Urban,Loan Default
+2023-0711,LP001452,Male,Yes,2,Graduate,No,4635,8000,180.0,1,Rural,Creditworthy
+2023-0711,LP001455,Male,Yes,0,Graduate,No,3571,1917,360.0,1,Urban,Creditworthy
+2023-0711,LP001465,Male,Yes,0,Graduate,No,6080,2569,360.0,0,Rural,Loan Default
+2023-0711,LP001466,Male,No,0,Graduate,No,3066,0,360.0,1,Semiurban,Creditworthy
+2023-0711,LP001469,Male,No,0,Graduate,Yes,20166,0,480.0,0,Urban,Creditworthy
+2023-0712,LP001471,Male,No,2,Not Graduate,No,3235,2015,360.0,1,Semiurban,Creditworthy
+2023-0712,LP001472,Female,No,0,Graduate,No,5058,0,360.0,1,Rural,Creditworthy
+2023-0712,LP001473,Male,No,0,Graduate,No,2014,1929,360.0,1,Urban,Creditworthy
+2023-0712,LP001475,Male,Yes,0,Graduate,Yes,3188,2286,360.0,0,Rural,Creditworthy
+2023-0712,LP001478,Male,No,0,Graduate,No,2718,0,360.0,1,Semiurban,Creditworthy
+2023-0713,LP001482,Male,Yes,0,Graduate,Yes,3459,0,120.0,1,Semiurban,Creditworthy
+2023-0713,LP001483,Male,Yes,3+,Graduate,No,13518,0,360.0,1,Rural,Creditworthy
+2023-0713,LP001486,Male,Yes,1,Graduate,No,4364,2500,360.0,1,Semiurban,Creditworthy
+2023-0713,LP001487,Male,No,0,Graduate,No,4895,0,360.0,1,Semiurban,Creditworthy
+2023-0713,LP001488,Male,Yes,3+,Graduate,No,4000,7750,360.0,1,Semiurban,Loan Default
+2023-0714,LP001489,Female,Yes,0,Graduate,No,4583,0,360.0,1,Rural,Loan Default
+2023-0714,LP001490,Male,Yes,2,Not Graduate,No,4766,1646,360.0,1,Semiurban,Creditworthy
+2023-0714,LP001491,Male,Yes,2,Graduate,Yes,3316,3500,360.0,1,Urban,Creditworthy
+2023-0714,LP001492,Male,No,0,Graduate,No,14999,0,360.0,0,Semiurban,Loan Default
+2023-0714,LP001493,Male,Yes,2,Not Graduate,No,4200,1430,360.0,1,Rural,Loan Default
+2023-0714,LP001496,Male,Yes,1,Graduate,No,4609,2333,360.0,0,Semiurban,Creditworthy
+2023-0715,LP001497,Male,Yes,2,Graduate,No,5042,2083,360.0,1,Rural,Creditworthy
+2023-0715,LP001498,Male,No,0,Graduate,No,5417,0,360.0,1,Urban,Creditworthy
+2023-0715,LP001499,Female,Yes,3+,Graduate,No,6260,0,360.0,1,Semiurban,Creditworthy
+2023-0715,LP001500,Male,Yes,1,Graduate,No,3333,4200,360.0,1,Urban,Creditworthy
+2023-0715,LP001501,Male,Yes,0,Graduate,No,3500,3250,360.0,1,Semiurban,Creditworthy
+2023-0715,LP001504,Male,No,0,Graduate,Yes,6950,0,180.0,1,Semiurban,Creditworthy
+2023-0716,LP001507,Male,Yes,0,Graduate,No,2698,2034,360.0,1,Semiurban,Creditworthy
+2023-0716,LP001508,Male,Yes,2,Graduate,No,11757,0,180.0,1,Urban,Creditworthy
+2023-0716,LP001514,Female,Yes,0,Graduate,No,2330,4486,360.0,1,Semiurban,Creditworthy
+2023-0716,LP001516,Female,Yes,2,Graduate,No,14866,0,360.0,1,Urban,Creditworthy
+2023-0716,LP001517,Male,Yes,3+,Graduate,No,9719,0,360.0,1,Urban,Creditworthy
+2023-0716,LP001518,Male,Yes,1,Graduate,No,1538,1425,360.0,1,Urban,Creditworthy
+2023-0717,LP001519,Female,No,0,Graduate,No,10000,1666,360.0,1,Rural,Loan Default
+2023-0717,LP001520,Male,Yes,0,Graduate,No,4860,830,360.0,1,Semiurban,Creditworthy
+2023-0717,LP001527,Male,Yes,3+,Graduate,No,6835,0,360.0,0,Semiurban,Creditworthy
+2023-0717,LP001528,Male,No,0,Graduate,No,6277,0,360.0,0,Rural,Loan Default
+2023-0717,LP001529,Male,Yes,0,Graduate,Yes,2577,3750,360.0,1,Rural,Creditworthy
+2023-0718,LP001531,Male,No,0,Graduate,No,9166,0,360.0,1,Urban,Creditworthy
+2023-0718,LP001532,Male,Yes,2,Not Graduate,No,2281,0,360.0,1,Rural,Loan Default
+2023-0718,LP001534,Male,No,0,Graduate,No,4452,0,360.0,1,Rural,Creditworthy
+2023-0718,LP001535,Male,No,0,Graduate,No,3254,0,360.0,1,Urban,Creditworthy
+2023-0718,LP001536,Male,Yes,3+,Graduate,No,39999,0,180.0,0,Semiurban,Creditworthy
+2023-0719,LP001541,Male,Yes,1,Graduate,No,6000,0,360.0,0,Rural,Creditworthy
+2023-0719,LP001542,Female,Yes,0,Graduate,No,2262,0,480.0,0,Semiurban,Loan Default
+2023-0719,LP001543,Male,Yes,1,Graduate,No,9538,0,360.0,1,Urban,Creditworthy
+2023-0719,LP001546,Male,No,0,Graduate,Yes,2980,2083,360.0,1,Rural,Creditworthy
+2023-0719,LP001547,Male,Yes,1,Graduate,No,3901,0,360.0,1,Urban,Creditworthy
+2023-0719,LP001548,Male,Yes,2,Not Graduate,No,2687,0,180.0,1,Rural,Creditworthy
+2023-0720,LP001552,Male,Yes,0,Graduate,No,4583,5625,360.0,1,Semiurban,Creditworthy
+2023-0720,LP001558,Male,No,0,Graduate,No,2243,2233,360.0,0,Semiurban,Creditworthy
+2023-0720,LP001560,Male,Yes,0,Not Graduate,No,1863,1041,360.0,1,Semiurban,Creditworthy
+2023-0720,LP001561,Female,Yes,0,Graduate,No,3417,1287,360.0,1,Semiurban,Creditworthy
+2023-0720,LP001562,Male,Yes,0,Graduate,No,7933,0,360.0,1,Urban,Loan Default
+2023-0721,LP001563,Female,No,0,Graduate,No,1596,1760,360.0,0,Urban,Loan Default
+2023-0721,LP001565,Male,Yes,1,Graduate,No,3089,1280,360.0,0,Semiurban,Creditworthy
+2023-0721,LP001567,Male,Yes,3+,Graduate,No,4513,0,360.0,1,Rural,Creditworthy
+2023-0721,LP001568,Male,Yes,0,Graduate,No,4500,0,360.0,1,Semiurban,Creditworthy
+2023-0721,LP001570,Male,Yes,2,Graduate,No,4167,1447,360.0,1,Rural,Creditworthy
+2023-0722,LP001572,Male,Yes,0,Graduate,No,9323,0,180.0,1,Urban,Creditworthy
+2023-0722,LP001573,Male,Yes,0,Not Graduate,No,4523,1350,360.0,1,Urban,Creditworthy
+2023-0722,LP001574,Male,Yes,0,Graduate,No,3707,3166,,1,Rural,Creditworthy
+2023-0722,LP001577,Female,Yes,0,Graduate,No,4583,0,360.0,1,Rural,Loan Default
+2023-0722,LP001578,Male,Yes,0,Graduate,No,2439,3333,360.0,1,Rural,Creditworthy
+2023-0723,LP001579,Male,No,0,Graduate,No,2237,0,480.0,0,Semiurban,Loan Default
+2023-0723,LP001580,Male,Yes,2,Graduate,No,8000,0,360.0,1,Semiurban,Creditworthy
+2023-0723,LP001581,Male,Yes,0,Not Graduate,Yes,1820,1769,360.0,1,Rural,Creditworthy
+2023-0723,LP001584,Female,No,0,Graduate,Yes,4742,0,360.0,1,Semiurban,Creditworthy
+2023-0723,LP001585,Male,Yes,3+,Graduate,No,51763,0,300.0,1,Urban,Creditworthy
+2023-0724,LP001586,Male,Yes,3+,Not Graduate,No,3522,0,180.0,1,Rural,Loan Default
+2023-0724,LP001587,Male,Yes,0,Graduate,No,4082,0,360.0,1,Semiurban,Creditworthy
+2023-0724,LP001589,Female,No,0,Graduate,No,3417,0,360.0,1,Urban,Creditworthy
+2023-0724,LP001591,Female,Yes,2,Graduate,No,2922,3396,360.0,1,Semiurban,Creditworthy
+2023-0724,LP001594,Male,Yes,0,Graduate,No,5708,5625,360.0,1,Semiurban,Creditworthy
+2023-0724,LP001599,Male,Yes,0,Graduate,No,4167,4754,360.0,1,Rural,Creditworthy
+2023-0725,LP001601,Male,No,3+,Graduate,No,4243,4123,360.0,0,Semiurban,Loan Default
+2023-0725,LP001603,Male,Yes,0,Not Graduate,Yes,4344,736,360.0,1,Semiurban,Loan Default
+2023-0725,LP001606,Male,Yes,0,Graduate,No,3497,1964,360.0,1,Rural,Creditworthy
+2023-0725,LP001607,Female,No,0,Not Graduate,No,0,1760,360.0,1,Semiurban,Creditworthy
+2023-0725,LP001608,Male,Yes,2,Graduate,No,2045,1619,360.0,1,Rural,Creditworthy
+2023-0726,LP001610,Male,Yes,3+,Graduate,No,5516,11300,360.0,0,Semiurban,Loan Default
+2023-0726,LP001611,Male,Yes,1,Graduate,No,1516,2900,,0,Rural,Loan Default
+2023-0726,LP001613,Female,No,0,Graduate,No,1762,2666,360.0,0,Urban,Loan Default
+2023-0726,LP001616,Male,Yes,1,Graduate,No,3750,0,360.0,1,Semiurban,Creditworthy
+2023-0726,LP001622,Male,Yes,2,Graduate,No,724,3510,360.0,0,Rural,Creditworthy
+2023-0726,LP001627,Male,No,0,Graduate,No,3125,0,360.0,1,Urban,Creditworthy
+2023-0727,LP001630,Male,No,0,Not Graduate,No,2333,1451,480.0,0,Urban,Loan Default
+2023-0727,LP001633,Male,Yes,1,Graduate,No,6400,7250,360.0,0,Urban,Loan Default
+2023-0727,LP001634,Male,No,0,Graduate,No,1916,5063,360.0,0,Rural,Loan Default
+2023-0727,LP001636,Male,Yes,0,Graduate,No,4600,0,180.0,1,Semiurban,Creditworthy
+2023-0727,LP001637,Male,Yes,1,Graduate,No,33846,0,360.0,1,Semiurban,Creditworthy
+2023-0728,LP001639,Female,Yes,0,Graduate,No,3625,0,360.0,1,Semiurban,Creditworthy
+2023-0728,LP001640,Male,Yes,0,Graduate,Yes,39147,4750,360.0,1,Semiurban,Creditworthy
+2023-0728,LP001641,Male,Yes,1,Graduate,Yes,2178,0,300.0,0,Rural,Loan Default
+2023-0728,LP001643,Male,Yes,0,Graduate,No,2383,2138,360.0,0,Rural,Creditworthy
+2023-0728,LP001644,Male,Yes,0,Graduate,Yes,674,5296,360.0,1,Rural,Creditworthy
+2023-0729,LP001647,Male,Yes,0,Graduate,No,9328,0,180.0,1,Rural,Creditworthy
+2023-0729,LP001650,Male,Yes,0,Graduate,No,2333,3803,360.0,1,Rural,Creditworthy
+2023-0729,LP001651,Male,Yes,3+,Graduate,No,3350,1560,360.0,1,Urban,Creditworthy
+2023-0729,LP001652,Male,No,0,Graduate,No,2500,6414,360.0,0,Rural,Loan Default
+2023-0729,LP001653,Male,No,0,Not Graduate,No,4885,0,360.0,1,Rural,Creditworthy
+2023-0729,LP001655,Female,No,0,Graduate,No,12500,0,360.0,0,Urban,Loan Default
+2023-0730,LP001656,Male,No,0,Graduate,No,12000,0,360.0,1,Semiurban,Loan Default
+2023-0730,LP001657,Male,Yes,0,Not Graduate,No,6033,0,360.0,1,Urban,Loan Default
+2023-0730,LP001658,Male,No,0,Graduate,No,3858,0,360.0,1,Semiurban,Creditworthy
+2023-0730,LP001660,Male,No,0,Graduate,No,4667,0,360.0,1,Semiurban,Creditworthy
+2023-0730,LP001662,Male,No,0,Graduate,No,6500,0,360.0,0,Urban,Loan Default
+2023-0731,LP001663,Male,Yes,2,Graduate,No,7500,0,360.0,1,Urban,Creditworthy
+2023-0731,LP001664,Male,No,0,Graduate,No,4191,0,360.0,1,Rural,Creditworthy
+2023-0731,LP001665,Male,Yes,1,Graduate,No,3125,2583,360.0,1,Semiurban,Loan Default
+2023-0731,LP001666,Male,No,0,Graduate,No,8333,3750,360.0,1,Rural,Creditworthy
+2023-0731,LP001667,Male,No,0,Graduate,No,3073,0,180.0,1,Urban,Creditworthy
+2023-0731,LP001669,Female,No,0,Not Graduate,No,1907,2365,,1,Urban,Creditworthy
+2023-0801,LP001671,Female,Yes,0,Graduate,No,3416,2816,360.0,0,Semiurban,Creditworthy
+2023-0801,LP001673,Male,No,0,Graduate,Yes,11000,0,360.0,1,Urban,Loan Default
+2023-0801,LP001674,Male,Yes,1,Not Graduate,No,2600,2500,360.0,1,Semiurban,Creditworthy
+2023-0801,LP001677,Male,No,2,Graduate,No,4923,0,360.0,0,Semiurban,Creditworthy
+2023-0801,LP001682,Male,Yes,3+,Not Graduate,No,3992,0,180.0,1,Urban,Creditworthy
+2023-0802,LP001688,Male,Yes,1,Not Graduate,No,3500,1083,360.0,1,Urban,Creditworthy
+2023-0802,LP001691,Male,Yes,2,Not Graduate,No,3917,0,360.0,1,Semiurban,Creditworthy
+2023-0802,LP001692,Female,No,0,Not Graduate,No,4408,0,360.0,1,Semiurban,Creditworthy
+2023-0802,LP001693,Female,No,0,Graduate,No,3244,0,360.0,1,Urban,Creditworthy
+2023-0802,LP001695,Male,Yes,1,Not Graduate,No,3321,2088,,1,Semiurban,Creditworthy
+2023-0803,LP001698,Male,No,0,Not Graduate,No,3975,2531,360.0,1,Rural,Creditworthy
+2023-0803,LP001699,Male,No,0,Graduate,No,2479,0,360.0,1,Urban,Creditworthy
+2023-0803,LP001702,Male,No,0,Graduate,No,3418,0,360.0,1,Semiurban,Creditworthy
+2023-0803,LP001703,Male,Yes,0,Graduate,No,3333,1270,360.0,1,Urban,Creditworthy
+2023-0803,LP001708,Female,No,0,Graduate,No,10000,0,360.0,1,Semiurban,Loan Default
+2023-0804,LP001711,Male,Yes,3+,Graduate,No,3430,1250,360.0,0,Semiurban,Creditworthy
+2023-0804,LP001713,Male,Yes,1,Graduate,Yes,7787,0,360.0,1,Urban,Creditworthy
+2023-0804,LP001715,Male,Yes,3+,Not Graduate,Yes,5703,0,360.0,1,Rural,Creditworthy
+2023-0804,LP001716,Male,Yes,0,Graduate,No,3173,3021,360.0,1,Urban,Creditworthy
+2023-0804,LP001718,Male,No,0,Graduate,No,3391,0,360.0,1,Rural,Creditworthy
+2023-0804,LP001720,Male,Yes,3+,Not Graduate,No,3850,983,360.0,1,Semiurban,Creditworthy
+2023-0805,LP001722,Male,Yes,0,Graduate,No,150,1800,360.0,1,Rural,Loan Default
+2023-0805,LP001726,Male,Yes,0,Graduate,No,3727,1775,360.0,1,Semiurban,Creditworthy
+2023-0805,LP001728,Male,Yes,1,Graduate,Yes,3343,1517,360.0,1,Rural,Creditworthy
+2023-0805,LP001732,Male,Yes,2,Graduate,Yes,5000,0,360.0,0,Semiurban,Loan Default
+2023-0805,LP001734,Female,Yes,2,Graduate,No,4283,2383,360.0,0,Semiurban,Creditworthy
+2023-0806,LP001735,Female,No,1,Graduate,No,3620,0,360.0,1,Urban,Creditworthy
+2023-0806,LP001736,Male,Yes,0,Graduate,No,2221,0,360.0,0,Urban,Loan Default
+2023-0806,LP001737,Male,No,0,Graduate,No,4000,0,84.0,1,Urban,Creditworthy
+2023-0806,LP001739,Male,Yes,0,Graduate,No,4258,0,360.0,1,Urban,Creditworthy
+2023-0806,LP001742,Male,Yes,2,Graduate,No,4500,0,360.0,1,Rural,Creditworthy
+2023-0806,LP001743,Male,Yes,2,Graduate,No,4009,1717,360.0,1,Semiurban,Creditworthy
+2023-0807,LP001744,Male,No,0,Graduate,No,2971,2791,360.0,1,Semiurban,Creditworthy
+2023-0807,LP001749,Male,Yes,0,Graduate,No,7578,1010,,1,Semiurban,Creditworthy
+2023-0807,LP001750,Male,Yes,0,Graduate,No,6250,0,360.0,1,Semiurban,Creditworthy
+2023-0807,LP001751,Male,Yes,0,Graduate,No,3250,0,360.0,1,Rural,Creditworthy
+2023-0807,LP001754,Male,Yes,0,Not Graduate,Yes,4735,0,360.0,1,Urban,Loan Default
+2023-0808,LP001757,Male,Yes,1,Graduate,No,2014,2925,360.0,1,Rural,Creditworthy
+2023-0808,LP001758,Male,Yes,2,Graduate,No,6250,1695,360.0,1,Semiurban,Creditworthy
+2023-0808,LP001760,Male,Yes,0,Graduate,No,4758,0,480.0,1,Semiurban,Creditworthy
+2023-0808,LP001761,Male,No,0,Graduate,Yes,6400,0,360.0,1,Rural,Creditworthy
+2023-0808,LP001765,Male,Yes,1,Graduate,No,2491,2054,360.0,1,Semiurban,Creditworthy
+2023-0809,LP001768,Male,Yes,0,Graduate,Yes,3716,0,180.0,1,Rural,Creditworthy
+2023-0809,LP001769,Female,No,0,Graduate,No,3333,1250,360.0,1,Semiurban,Creditworthy
+2023-0809,LP001770,Male,No,0,Not Graduate,No,3189,2598,,1,Rural,Creditworthy
+2023-0809,LP001771,Female,No,3+,Graduate,No,4083,0,360.0,0,Semiurban,Creditworthy
+2023-0809,LP001776,Female,No,0,Graduate,No,8333,0,360.0,1,Semiurban,Creditworthy
+2023-0809,LP001778,Male,Yes,1,Graduate,No,3155,1779,360.0,1,Semiurban,Creditworthy
+2023-0810,LP001784,Male,Yes,1,Graduate,No,5500,1260,360.0,1,Rural,Creditworthy
+2023-0810,LP001785,Male,No,0,Graduate,No,4727,0,360.0,0,Rural,Loan Default
+2023-0810,LP001786,Male,Yes,0,Graduate,Yes,5746,0,360.0,0,Urban,Loan Default
+2023-0810,LP001787,Male,Yes,3+,Graduate,No,3089,2999,240.0,1,Rural,Creditworthy
+2023-0810,LP001788,Female,No,0,Graduate,Yes,3463,0,360.0,0,Urban,Creditworthy
+2023-0811,LP001789,Male,Yes,3+,Not Graduate,Yes,6794,528,360.0,0,Urban,Loan Default
+2023-0811,LP001790,Female,No,1,Graduate,No,3812,0,360.0,1,Rural,Creditworthy
+2023-0811,LP001791,Male,Yes,0,Graduate,Yes,32000,0,360.0,0,Semiurban,Creditworthy
+2023-0811,LP001792,Male,Yes,1,Graduate,No,3315,0,360.0,1,Semiurban,Creditworthy
+2023-0811,LP001794,Male,Yes,2,Graduate,Yes,10890,0,12.0,1,Rural,Creditworthy
+2023-0812,LP001797,Female,No,0,Graduate,No,12941,0,300.0,1,Urban,Creditworthy
+2023-0812,LP001798,Male,Yes,2,Graduate,No,5819,5000,360.0,1,Rural,Creditworthy
+2023-0812,LP001800,Male,Yes,1,Not Graduate,No,2510,1983,180.0,1,Urban,Creditworthy
+2023-0812,LP001806,Male,No,0,Graduate,No,2965,5701,60.0,1,Urban,Creditworthy
+2023-0812,LP001807,Male,Yes,2,Graduate,Yes,6250,1300,360.0,1,Rural,Creditworthy
+2023-0813,LP001811,Male,Yes,0,Not Graduate,No,3406,4417,360.0,1,Semiurban,Creditworthy
+2023-0813,LP001813,Male,No,0,Graduate,Yes,6050,4333,180.0,1,Urban,Loan Default
+2023-0813,LP001814,Male,Yes,2,Graduate,No,9703,0,360.0,1,Urban,Creditworthy
+2023-0813,LP001815,Male,No,0,Not Graduate,No,3276,0,360.0,1,Semiurban,Creditworthy
+2023-0813,LP001817,Male,No,0,Not Graduate,Yes,8703,0,360.0,0,Rural,Loan Default
+2023-0814,LP001818,Male,Yes,1,Graduate,No,4742,717,360.0,1,Semiurban,Creditworthy
+2023-0814,LP001819,Male,Yes,1,Not Graduate,No,6608,0,180.0,1,Urban,Creditworthy
+2023-0814,LP001822,Male,No,0,Graduate,No,5900,0,360.0,1,Urban,Creditworthy
+2023-0814,LP001824,Male,Yes,1,Graduate,No,2882,1843,480.0,1,Semiurban,Creditworthy
+2023-0814,LP001825,Male,Yes,0,Graduate,No,1809,1868,360.0,1,Urban,Creditworthy
+2023-0814,LP001827,Male,No,0,Graduate,No,3071,4309,360.0,1,Urban,Creditworthy
+2023-0815,LP001831,Male,Yes,0,Graduate,No,2783,1456,360.0,1,Urban,Creditworthy
+2023-0815,LP001835,Male,Yes,0,Not Graduate,No,1668,3890,360.0,0,Semiurban,Loan Default
+2023-0815,LP001836,Female,No,2,Graduate,No,3427,0,360.0,1,Urban,Loan Default
+2023-0815,LP001841,Male,No,0,Not Graduate,Yes,2583,2167,360.0,1,Rural,Creditworthy
+2023-0815,LP001842,Male,No,0,Graduate,No,5000,0,360.0,1,Rural,Creditworthy
+2023-0815,LP001843,Male,Yes,1,Not Graduate,No,2661,7101,180.0,1,Semiurban,Creditworthy
+2023-0816,LP001844,Male,No,0,Graduate,Yes,16250,0,360.0,0,Urban,Loan Default
+2023-0816,LP001846,Female,No,3+,Graduate,No,3083,0,360.0,1,Rural,Creditworthy
+2023-0816,LP001849,Male,No,0,Not Graduate,No,6045,0,360.0,0,Rural,Loan Default
+2023-0816,LP001853,Male,Yes,1,Not Graduate,No,2463,2360,360.0,0,Urban,Loan Default
+2023-0816,LP001854,Male,Yes,3+,Graduate,No,5250,0,360.0,1,Urban,Loan Default
+2023-0816,LP001855,Male,Yes,2,Graduate,No,4855,0,360.0,1,Rural,Creditworthy
+2023-0817,LP001857,Male,No,0,Not Graduate,Yes,1599,2474,300.0,1,Semiurban,Creditworthy
+2023-0817,LP001859,Male,Yes,0,Graduate,No,14683,2100,360.0,1,Rural,Creditworthy
+2023-0817,LP001862,Male,Yes,2,Graduate,Yes,4246,4246,360.0,1,Urban,Creditworthy
+2023-0817,LP001864,Male,Yes,3+,Not Graduate,No,4931,0,360.0,0,Semiurban,Loan Default
+2023-0817,LP001865,Male,Yes,1,Graduate,No,6083,4250,360.0,0,Urban,Creditworthy
+2023-0818,LP001867,Male,Yes,0,Graduate,No,4333,2291,350.0,1,Rural,Creditworthy
+2023-0818,LP001868,Male,No,0,Graduate,No,2060,2209,360.0,1,Semiurban,Creditworthy
+2023-0818,LP001870,Female,No,1,Graduate,No,3481,0,36.0,1,Semiurban,Loan Default
+2023-0818,LP001871,Female,No,0,Graduate,No,7200,0,360.0,1,Rural,Creditworthy
+2023-0818,LP001872,Male,No,0,Graduate,Yes,5166,0,360.0,1,Semiurban,Creditworthy
+2023-0819,LP001875,Male,No,0,Graduate,No,4095,3447,360.0,1,Rural,Creditworthy
+2023-0819,LP001877,Male,Yes,2,Graduate,No,4708,1387,360.0,1,Semiurban,Creditworthy
+2023-0819,LP001878,Male,No,1,Graduate,No,5823,2529,360.0,1,Semiurban,Creditworthy
+2023-0819,LP001881,Male,Yes,0,Not Graduate,No,7895,0,360.0,1,Rural,Creditworthy
+2023-0819,LP001882,Male,Yes,3+,Graduate,No,4333,1811,360.0,0,Urban,Creditworthy
+2023-0819,LP001883,Female,No,0,Graduate,No,3418,0,360.0,1,Rural,Loan Default
+2023-0820,LP001884,Female,No,1,Graduate,No,2876,1560,360.0,1,Urban,Creditworthy
+2023-0820,LP001886,Male,No,0,Graduate,No,4150,4256,360.0,1,Rural,Creditworthy
+2023-0820,LP001888,Female,No,0,Graduate,No,3237,0,360.0,1,Urban,Creditworthy
+2023-0820,LP001891,Male,Yes,0,Graduate,No,11146,0,360.0,1,Urban,Creditworthy
+2023-0820,LP001892,Male,No,0,Graduate,No,2833,1857,360.0,1,Rural,Creditworthy
+2023-0821,LP001894,Male,Yes,0,Graduate,No,2620,2223,360.0,1,Semiurban,Creditworthy
+2023-0821,LP001896,Male,Yes,2,Graduate,No,3900,0,360.0,1,Semiurban,Creditworthy
+2023-0821,LP001900,Male,Yes,1,Graduate,No,2750,1842,360.0,1,Semiurban,Creditworthy
+2023-0821,LP001903,Male,Yes,0,Graduate,No,3993,3274,360.0,1,Semiurban,Creditworthy
+2023-0821,LP001904,Male,Yes,0,Graduate,No,3103,1300,360.0,1,Urban,Creditworthy
+2023-0822,LP001906,Male,No,0,Graduate,Yes,2964,0,360.0,0,Semiurban,Loan Default
+2023-0822,LP001907,Male,Yes,0,Graduate,No,14583,0,360.0,1,Semiurban,Creditworthy
+2023-0822,LP001908,Female,Yes,0,Not Graduate,No,4100,0,360.0,0,Rural,Creditworthy
+2023-0822,LP001909,Male,No,0,Graduate,No,5583,0,360.0,1,Urban,Creditworthy
+2023-0822,LP001910,Male,No,1,Not Graduate,Yes,4053,2426,360.0,0,Urban,Loan Default
+2023-0823,LP001911,Female,No,0,Graduate,No,2708,0,360.0,1,Rural,Creditworthy
+2023-0823,LP001914,Male,Yes,0,Graduate,No,3927,800,360.0,1,Semiurban,Creditworthy
+2023-0823,LP001915,Male,Yes,2,Graduate,No,2301,986,180.0,1,Urban,Creditworthy
+2023-0823,LP001917,Female,No,0,Graduate,No,1811,1666,360.0,1,Urban,Creditworthy
+2023-0823,LP001921,Male,No,1,Graduate,No,3180,2370,240.0,0,Rural,Creditworthy
+2023-0824,LP001922,Male,Yes,0,Graduate,No,20667,0,360.0,1,Rural,Loan Default
+2023-0824,LP001923,Male,No,0,Not Graduate,No,2268,0,360.0,0,Semiurban,Loan Default
+2023-0824,LP001924,Male,No,0,Graduate,No,3158,3053,360.0,1,Rural,Creditworthy
+2023-0824,LP001925,Female,No,0,Graduate,Yes,2600,1717,300.0,1,Semiurban,Loan Default
+2023-0824,LP001926,Male,Yes,0,Graduate,No,3704,2000,360.0,1,Rural,Creditworthy
+2023-0824,LP001931,Female,No,0,Graduate,No,4124,0,360.0,1,Semiurban,Creditworthy
+2023-0825,LP001933,Male,No,2,Not Graduate,No,1141,2017,360.0,0,Urban,Loan Default
+2023-0825,LP001935,Male,No,0,Graduate,No,9508,0,360.0,1,Rural,Creditworthy
+2023-0825,LP001936,Male,Yes,0,Graduate,No,3075,2416,360.0,1,Rural,Creditworthy
+2023-0825,LP001938,Male,Yes,2,Graduate,No,4400,0,360.0,0,Semiurban,Creditworthy
+2023-0825,LP001940,Male,Yes,2,Graduate,No,3153,1560,360.0,1,Urban,Creditworthy
+2023-0826,LP001943,Male,Yes,0,Graduate,No,3042,3167,360.0,1,Urban,Creditworthy
+2023-0826,LP001945,Female,No,0,Graduate,No,5417,0,480.0,0,Urban,Loan Default
+2023-0826,LP001947,Male,Yes,0,Graduate,No,2383,3334,360.0,1,Semiurban,Creditworthy
+2023-0826,LP001949,Male,Yes,3+,Graduate,Yes,4416,1250,360.0,1,Urban,Creditworthy
+2023-0826,LP001950,Female,Yes,3+,Graduate,No,1750,2935,360.0,0,Semiurban,Loan Default
+2023-0826,LP001953,Male,Yes,1,Graduate,No,6875,0,360.0,1,Semiurban,Creditworthy
+2023-0827,LP001954,Female,Yes,1,Graduate,No,4666,0,360.0,1,Urban,Creditworthy
+2023-0827,LP001955,Female,No,0,Graduate,No,5000,2541,480.0,1,Rural,Loan Default
+2023-0827,LP001959,Female,Yes,1,Graduate,No,3564,0,360.0,1,Rural,Creditworthy
+2023-0827,LP001961,Female,No,0,Graduate,No,3958,0,360.0,1,Rural,Creditworthy
+2023-0827,LP001963,Male,Yes,1,Graduate,No,2014,2925,360.0,1,Urban,Loan Default
+2023-0828,LP001964,Male,Yes,0,Not Graduate,No,1800,2934,360.0,0,Urban,Loan Default
+2023-0828,LP001972,Male,Yes,0,Not Graduate,No,2875,1750,360.0,1,Semiurban,Creditworthy
+2023-0828,LP001973,Male,Yes,2,Not Graduate,No,4483,0,360.0,1,Rural,Creditworthy
+2023-0828,LP001974,Female,No,0,Graduate,No,5000,0,360.0,1,Rural,Creditworthy
+2023-0828,LP001975,Male,Yes,0,Graduate,No,5225,0,360.0,1,Rural,Creditworthy
+2023-0829,LP001977,Male,Yes,1,Graduate,No,1625,1803,360.0,1,Urban,Creditworthy
+2023-0829,LP001978,Male,No,0,Graduate,No,4000,2500,360.0,1,Rural,Creditworthy
+2023-0829,LP001979,Male,No,0,Graduate,No,3017,2845,180.0,0,Urban,Loan Default
+2023-0829,LP001990,Male,No,0,Not Graduate,No,2000,0,360.0,1,Urban,Loan Default
+2023-0829,LP001993,Female,No,0,Graduate,No,3762,1666,360.0,1,Rural,Creditworthy
+2023-0829,LP001994,Female,No,0,Graduate,No,2400,1863,360.0,0,Urban,Loan Default
+2023-0830,LP001995,Male,Yes,0,Not Graduate,No,2431,1820,360.0,0,Rural,Loan Default
+2023-0830,LP001996,Male,No,0,Graduate,No,20233,0,360.0,1,Rural,Loan Default
+2023-0830,LP001998,Male,Yes,2,Not Graduate,No,7667,0,360.0,0,Rural,Creditworthy
+2023-0830,LP001999,Male,Yes,2,Graduate,Yes,4912,4614,360.0,1,Rural,Creditworthy
+2023-0830,LP002002,Female,No,0,Graduate,No,2917,0,360.0,1,Semiurban,Creditworthy
+2023-0830,LP002004,Male,No,0,Not Graduate,No,2927,2405,360.0,1,Semiurban,Creditworthy
+2023-0831,LP002006,Female,No,0,Graduate,No,2507,0,360.0,1,Rural,Creditworthy
+2023-0831,LP002007,Male,Yes,2,Not Graduate,No,2500,3333,360.0,1,Urban,Creditworthy
+2023-0831,LP002008,Male,Yes,2,Graduate,Yes,5746,0,84.0,0,Rural,Creditworthy
+2023-0831,LP002009,Female,No,0,Graduate,No,2918,0,360.0,0,Rural,Creditworthy
+2023-0831,LP002016,Male,Yes,2,Graduate,No,5128,0,360.0,1,Rural,Creditworthy
+2023-0831,LP002017,Male,Yes,3+,Graduate,No,15312,0,360.0,0,Urban,Creditworthy
+2023-0901,LP002018,Male,Yes,2,Graduate,No,3958,2632,360.0,1,Semiurban,Creditworthy
+2023-0901,LP002024,Male,Yes,0,Graduate,No,2473,1843,360.0,1,Rural,Loan Default
+2023-0901,LP002027,Male,Yes,0,Graduate,No,4334,2945,360.0,1,Semiurban,Creditworthy
+2023-0901,LP002028,Male,Yes,2,Graduate,No,4358,0,360.0,1,Urban,Creditworthy
+2023-0901,LP002031,Male,Yes,1,Not Graduate,No,3399,1640,180.0,1,Urban,Creditworthy
+2023-0902,LP002035,Male,Yes,2,Graduate,No,3717,0,360.0,1,Semiurban,Creditworthy
+2023-0902,LP002036,Male,Yes,0,Graduate,No,2058,2134,360.0,0,Urban,Creditworthy
+2023-0902,LP002042,Female,Yes,1,Graduate,No,4000,3917,360.0,1,Rural,Creditworthy
+2023-0902,LP002043,Female,No,1,Graduate,No,3541,0,360.0,0,Semiurban,Creditworthy
+2023-0902,LP002045,Male,Yes,3+,Graduate,No,10166,750,,1,Urban,Creditworthy
+2023-0903,LP002046,Male,Yes,0,Not Graduate,No,4483,0,360.0,0,Semiurban,Creditworthy
+2023-0903,LP002047,Male,Yes,2,Not Graduate,No,4521,1184,360.0,1,Semiurban,Creditworthy
+2023-0903,LP002050,Male,Yes,1,Graduate,Yes,10000,0,360.0,1,Rural,Loan Default
+2023-0903,LP002051,Male,Yes,0,Graduate,No,2400,2167,360.0,1,Semiurban,Creditworthy
+2023-0903,LP002053,Male,Yes,3+,Graduate,No,4342,189,360.0,1,Semiurban,Creditworthy
+2023-0904,LP002054,Male,Yes,2,Not Graduate,No,3601,1590,360.0,1,Rural,Creditworthy
+2023-0904,LP002055,Female,No,0,Graduate,No,3166,2985,360.0,0,Rural,Creditworthy
+2023-0904,LP002056,Male,Yes,2,Graduate,No,9167,0,360.0,1,Semiurban,Creditworthy
+2023-0904,LP002057,Male,Yes,0,Not Graduate,No,13083,0,360.0,1,Rural,Creditworthy
+2023-0904,LP002059,Male,Yes,2,Graduate,No,7874,3967,360.0,1,Rural,Creditworthy
+2023-0904,LP002062,Female,Yes,1,Graduate,No,4333,0,84.0,1,Rural,Creditworthy
+2023-0905,LP002064,Male,No,0,Graduate,No,4083,0,360.0,1,Urban,Creditworthy
+2023-0905,LP002065,Male,Yes,3+,Graduate,No,15000,0,360.0,1,Rural,Creditworthy
+2023-0905,LP002067,Male,Yes,1,Graduate,Yes,8666,4983,360.0,0,Rural,Loan Default
+2023-0905,LP002068,Male,No,0,Graduate,No,4917,0,360.0,0,Rural,Creditworthy
+2023-0905,LP002069,Male,Yes,2,Not Graduate,Yes,3785,2912,360.0,0,Rural,Loan Default
+2023-0906,LP002070,Male,Yes,3+,Not Graduate,No,2654,1998,360.0,0,Rural,Loan Default
+2023-0906,LP002077,Male,Yes,1,Graduate,No,10000,2690,360.0,1,Semiurban,Creditworthy
+2023-0906,LP002082,Male,Yes,0,Graduate,Yes,5818,2160,360.0,1,Semiurban,Creditworthy
+2023-0906,LP002083,Male,No,0,Graduate,Yes,5833,0,360.0,1,Urban,Creditworthy
+2023-0906,LP002086,Female,Yes,0,Graduate,No,4333,2451,360.0,1,Urban,Loan Default
+2023-0906,LP002087,Female,No,0,Graduate,No,2500,0,360.0,1,Urban,Creditworthy
+2023-0907,LP002090,Male,Yes,1,Graduate,No,4796,0,360.0,0,Semiurban,Creditworthy
+2023-0907,LP002096,Male,Yes,0,Not Graduate,No,2000,1600,360.0,1,Rural,Creditworthy
+2023-0907,LP002097,Male,No,1,Graduate,No,4384,1793,360.0,1,Urban,Creditworthy
+2023-0907,LP002098,Male,No,0,Graduate,No,2935,0,360.0,1,Semiurban,Creditworthy
+2023-0907,LP002099,Male,Yes,2,Graduate,No,2540,700,360.0,0,Urban,Creditworthy
+2023-0908,LP002100,Male,No,0,Graduate,No,2833,0,360.0,1,Urban,Creditworthy
+2023-0908,LP002101,Male,Yes,0,Graduate,Yes,63337,0,180.0,1,Urban,Creditworthy
+2023-0908,LP002102,Male,Yes,0,Graduate,Yes,1900,1442,360.0,1,Rural,Creditworthy
+2023-0908,LP002103,Male,Yes,1,Graduate,Yes,9833,1833,180.0,1,Urban,Creditworthy
+2023-0908,LP002105,Male,Yes,0,Graduate,Yes,8706,0,480.0,1,Rural,Creditworthy
+2023-0909,LP002106,Male,Yes,0,Graduate,Yes,5503,4490,,1,Semiurban,Creditworthy
+2023-0909,LP002107,Male,Yes,3+,Not Graduate,No,2855,542,360.0,1,Urban,Creditworthy
+2023-0909,LP002110,Male,Yes,1,Graduate,Yes,5250,688,360.0,1,Rural,Creditworthy
+2023-0909,LP002111,Male,Yes,0,Graduate,No,3016,1300,360.0,0,Urban,Creditworthy
+2023-0909,LP002112,Male,Yes,2,Graduate,Yes,2500,4600,360.0,1,Rural,Creditworthy
+2023-0909,LP002113,Female,No,3+,Not Graduate,No,1830,0,360.0,0,Urban,Loan Default
+2023-0910,LP002114,Female,No,0,Graduate,No,4160,0,360.0,1,Semiurban,Creditworthy
+2023-0910,LP002115,Male,Yes,3+,Not Graduate,No,2647,1587,360.0,1,Rural,Loan Default
+2023-0910,LP002116,Female,No,0,Graduate,No,2378,0,360.0,1,Rural,Loan Default
+2023-0910,LP002117,Female,Yes,0,Graduate,No,3159,2374,360.0,1,Semiurban,Creditworthy
+2023-0910,LP002118,Female,No,0,Graduate,No,1937,1152,360.0,1,Semiurban,Creditworthy
+2023-0911,LP002119,Male,Yes,1,Not Graduate,No,4554,1229,360.0,1,Urban,Creditworthy
+2023-0911,LP002123,Male,Yes,0,Graduate,No,2613,2417,360.0,1,Semiurban,Creditworthy
+2023-0911,LP002125,Male,Yes,1,Graduate,No,4960,2600,360.0,1,Semiurban,Creditworthy
+2023-0911,LP002126,Male,Yes,3+,Not Graduate,No,3173,0,360.0,1,Semiurban,Creditworthy
+2023-0911,LP002128,Male,Yes,2,Graduate,Yes,2583,2330,360.0,1,Rural,Creditworthy
+2023-0912,LP002129,Male,Yes,0,Graduate,No,2499,2458,360.0,1,Semiurban,Creditworthy
+2023-0912,LP002130,Male,Yes,0,Not Graduate,No,3523,3230,360.0,0,Rural,Loan Default
+2023-0912,LP002131,Male,Yes,2,Not Graduate,No,3083,2168,360.0,1,Urban,Creditworthy
+2023-0912,LP002137,Male,Yes,0,Graduate,No,6333,4583,360.0,0,Semiurban,Creditworthy
+2023-0912,LP002138,Male,Yes,0,Graduate,No,2625,6250,360.0,1,Rural,Creditworthy
+2023-0913,LP002139,Male,Yes,0,Graduate,No,9083,0,360.0,1,Semiurban,Creditworthy
+2023-0913,LP002140,Male,No,0,Graduate,No,8750,4167,360.0,1,Rural,Loan Default
+2023-0913,LP002141,Male,Yes,3+,Graduate,No,2666,2083,360.0,1,Rural,Creditworthy
+2023-0913,LP002142,Female,Yes,0,Graduate,Yes,5500,0,360.0,0,Rural,Loan Default
+2023-0913,LP002143,Female,Yes,0,Graduate,No,2423,505,360.0,1,Semiurban,Creditworthy
+2023-0914,LP002144,Female,No,0,Graduate,No,3813,0,180.0,1,Urban,Creditworthy
+2023-0914,LP002148,Male,Yes,1,Graduate,No,3074,1083,360.0,1,Semiurban,Creditworthy
+2023-0914,LP002149,Male,Yes,2,Graduate,No,8333,3167,360.0,1,Rural,Creditworthy
+2023-0914,LP002151,Male,Yes,1,Graduate,No,3875,0,360.0,1,Urban,Loan Default
+2023-0914,LP002152,Female,No,0,Graduate,No,4213,0,360.0,1,Urban,Creditworthy
+2023-0914,LP002158,Male,Yes,0,Not Graduate,No,3000,1666,480.0,0,Urban,Loan Default
+2023-0915,LP002160,Male,Yes,3+,Graduate,No,5167,3167,360.0,1,Semiurban,Creditworthy
+2023-0915,LP002161,Female,No,1,Graduate,No,4723,0,360.0,1,Semiurban,Loan Default
+2023-0915,LP002165,Female,No,1,Not Graduate,No,2038,4027,360.0,1,Rural,Creditworthy
+2023-0915,LP002167,Female,No,0,Graduate,No,2362,0,360.0,1,Urban,Creditworthy
+2023-0915,LP002168,Male,No,0,Graduate,No,5333,2400,360.0,0,Rural,Loan Default
+2023-0915,LP002170,Male,Yes,2,Graduate,No,5000,3667,360.0,1,Semiurban,Creditworthy
+2023-0916,LP002172,Male,Yes,3+,Graduate,Yes,5384,0,360.0,1,Semiurban,Creditworthy
+2023-0916,LP002175,Male,Yes,0,Graduate,No,4750,2333,360.0,1,Urban,Creditworthy
+2023-0916,LP002176,Male,No,0,Graduate,No,5708,0,360.0,1,Rural,Creditworthy
+2023-0916,LP002178,Male,Yes,0,Graduate,No,3013,3033,300.0,0,Urban,Creditworthy
+2023-0916,LP002180,Male,No,0,Graduate,Yes,6822,0,360.0,1,Rural,Creditworthy
+2023-0916,LP002181,Male,No,0,Not Graduate,No,6216,0,360.0,1,Rural,Loan Default
+2023-0917,LP002183,Male,Yes,0,Not Graduate,No,3754,3719,,1,Rural,Creditworthy
+2023-0917,LP002184,Male,Yes,0,Not Graduate,No,2914,2130,300.0,1,Urban,Creditworthy
+2023-0917,LP002186,Male,Yes,0,Not Graduate,No,2747,2458,36.0,1,Semiurban,Creditworthy
+2023-0917,LP002187,Male,No,0,Graduate,No,2500,0,480.0,1,Semiurban,Loan Default
+2023-0917,LP002188,Male,No,0,Graduate,No,5124,0,,0,Rural,Loan Default
+2023-0918,LP002190,Male,Yes,1,Graduate,No,6325,0,360.0,1,Semiurban,Creditworthy
+2023-0918,LP002191,Male,Yes,0,Graduate,No,19730,5266,360.0,1,Rural,Loan Default
+2023-0918,LP002192,Male,Yes,0,Graduate,No,7830,2183,360.0,1,Rural,Creditworthy
+2023-0918,LP002194,Female,No,0,Graduate,Yes,15759,0,360.0,1,Semiurban,Creditworthy
+2023-0918,LP002195,Male,Yes,1,Graduate,Yes,3507,3148,360.0,1,Rural,Creditworthy
+2023-0919,LP002197,Male,Yes,2,Graduate,No,5185,0,360.0,1,Semiurban,Creditworthy
+2023-0919,LP002201,Male,Yes,2,Graduate,Yes,9323,7873,300.0,1,Rural,Creditworthy
+2023-0919,LP002205,Male,No,1,Graduate,No,3062,1987,180.0,0,Urban,Loan Default
+2023-0919,LP002208,Male,Yes,1,Graduate,No,3747,2139,360.0,1,Urban,Creditworthy
+2023-0919,LP002209,Female,No,0,Graduate,No,2764,1459,360.0,1,Urban,Creditworthy
+2023-0919,LP002211,Male,Yes,0,Graduate,No,4817,923,180.0,1,Urban,Creditworthy
+2023-0920,LP002212,Male,Yes,0,Graduate,No,2166,2166,360.0,0,Urban,Creditworthy
+2023-0920,LP002219,Male,Yes,3+,Graduate,No,8750,4996,360.0,1,Rural,Creditworthy
+2023-0920,LP002223,Male,Yes,0,Graduate,No,4310,0,360.0,0,Semiurban,Creditworthy
+2023-0920,LP002224,Male,No,0,Graduate,No,3069,0,480.0,1,Urban,Loan Default
+2023-0920,LP002225,Male,Yes,2,Graduate,No,5391,0,360.0,1,Urban,Creditworthy
+2023-0921,LP002226,Male,Yes,0,Graduate,Yes,3333,2500,360.0,1,Semiurban,Creditworthy
+2023-0921,LP002229,Male,No,0,Graduate,No,5941,4232,360.0,1,Semiurban,Creditworthy
+2023-0921,LP002231,Female,No,0,Graduate,No,6000,0,360.0,1,Urban,Creditworthy
+2023-0921,LP002234,Male,No,0,Graduate,Yes,7167,0,360.0,1,Urban,Creditworthy
+2023-0921,LP002236,Male,Yes,2,Graduate,No,4566,0,360.0,1,Urban,Creditworthy
+2023-0922,LP002237,Male,No,1,Graduate,Yes,3667,0,180.0,1,Urban,Creditworthy
+2023-0922,LP002239,Male,No,0,Not Graduate,No,2346,1600,360.0,1,Semiurban,Creditworthy
+2023-0922,LP002240,Male,Yes,0,Not Graduate,No,3500,2168,360.0,1,Rural,Creditworthy
+2023-0922,LP002243,Male,Yes,0,Not Graduate,No,3010,3136,360.0,0,Urban,Loan Default
+2023-0922,LP002244,Male,Yes,0,Graduate,No,2333,2417,360.0,1,Urban,Creditworthy
+2023-0923,LP002245,Male,Yes,2,Not Graduate,No,2896,0,480.0,1,Urban,Creditworthy
+2023-0923,LP002250,Male,Yes,0,Graduate,No,5488,0,360.0,1,Rural,Creditworthy
+2023-0923,LP002253,Female,No,1,Graduate,No,5062,0,300.0,1,Rural,Creditworthy
+2023-0923,LP002255,Male,No,3+,Graduate,No,9167,0,360.0,1,Rural,Creditworthy
+2023-0923,LP002256,Female,No,2,Graduate,Yes,5184,0,360.0,0,Semiurban,Loan Default
+2023-0924,LP002257,Female,No,0,Graduate,No,2545,0,360.0,1,Urban,Creditworthy
+2023-0924,LP002262,Male,Yes,3+,Graduate,No,9504,0,360.0,1,Rural,Creditworthy
+2023-0924,LP002263,Male,Yes,0,Graduate,No,2583,2115,360.0,0,Urban,Creditworthy
+2023-0924,LP002264,Male,Yes,0,Graduate,No,2553,1768,360.0,1,Urban,Creditworthy
+2023-0924,LP002265,Male,Yes,2,Not Graduate,No,1993,1625,180.0,1,Semiurban,Creditworthy
+2023-0924,LP002266,Male,Yes,2,Graduate,No,3100,1400,360.0,1,Urban,Creditworthy
+2023-0925,LP002270,Male,Yes,1,Graduate,No,3436,3809,360.0,1,Rural,Creditworthy
+2023-0925,LP002272,Male,Yes,2,Graduate,No,3276,484,360.0,0,Semiurban,Creditworthy
+2023-0925,LP002277,Female,No,0,Graduate,No,3180,0,360.0,0,Urban,Loan Default
+2023-0925,LP002279,Male,No,0,Graduate,No,2412,2755,360.0,1,Rural,Creditworthy
+2023-0925,LP002281,Male,Yes,0,Graduate,No,3033,1459,360.0,1,Urban,Creditworthy
+2023-0926,LP002284,Male,No,0,Not Graduate,No,3902,1666,360.0,1,Rural,Creditworthy
+2023-0926,LP002286,Male,Yes,3+,Not Graduate,No,5180,0,360.0,0,Urban,Loan Default
+2023-0926,LP002287,Female,No,0,Graduate,No,1500,1800,360.0,0,Semiurban,Loan Default
+2023-0926,LP002288,Male,Yes,2,Not Graduate,No,2889,0,180.0,0,Urban,Loan Default
+2023-0926,LP002294,Male,No,0,Graduate,No,14911,14507,360.0,1,Semiurban,Creditworthy
+2023-0926,LP002296,Male,No,0,Not Graduate,No,2755,0,300.0,1,Rural,Loan Default
+2023-0927,LP002297,Male,No,0,Graduate,No,2500,20000,360.0,1,Semiurban,Creditworthy
+2023-0927,LP002298,Female,No,0,Graduate,Yes,2860,2988,360.0,1,Urban,Creditworthy
+2023-0927,LP002300,Female,No,0,Not Graduate,No,1963,0,360.0,1,Semiurban,Creditworthy
+2023-0927,LP002301,Female,No,0,Graduate,Yes,7441,0,360.0,1,Rural,Loan Default
+2023-0927,LP002305,Female,No,0,Graduate,No,4547,0,360.0,1,Semiurban,Creditworthy
+2023-0928,LP002306,Male,Yes,0,Graduate,No,1173,1594,180.0,1,Rural,Creditworthy
+2023-0928,LP002308,Male,Yes,0,Not Graduate,No,2167,2400,360.0,1,Urban,Creditworthy
+2023-0928,LP002310,Female,No,1,Graduate,No,7600,0,360.0,1,Semiurban,Creditworthy
+2023-0928,LP002311,Female,Yes,0,Graduate,No,2157,1788,360.0,1,Urban,Creditworthy
+2023-0928,LP002314,Female,No,0,Not Graduate,No,2213,0,360.0,1,Rural,Creditworthy
+2023-0929,LP002315,Male,Yes,1,Graduate,No,8300,0,300.0,0,Semiurban,Loan Default
+2023-0929,LP002316,Male,No,0,Graduate,No,2231,2774,360.0,0,Urban,Loan Default
+2023-0929,LP002317,Male,Yes,3+,Graduate,No,81000,0,360.0,0,Rural,Loan Default
+2023-0929,LP002318,Female,No,1,Not Graduate,Yes,3867,0,360.0,1,Semiurban,Loan Default
+2023-0929,LP002319,Male,Yes,0,Graduate,Yes,6256,0,360.0,0,Urban,Creditworthy
+2023-0929,LP002321,Female,No,0,Graduate,No,2274,5211,360.0,0,Semiurban,Loan Default
+2023-0930,LP002325,Male,Yes,2,Not Graduate,No,6166,13983,360.0,1,Rural,Creditworthy
+2023-0930,LP002326,Male,Yes,2,Not Graduate,No,2513,1110,360.0,1,Semiurban,Creditworthy
+2023-0930,LP002328,Male,Yes,0,Not Graduate,No,6096,0,360.0,0,Rural,Loan Default
+2023-0930,LP002329,Male,No,0,Graduate,No,4333,0,480.0,1,Urban,Creditworthy
+2023-0930,LP002332,Male,Yes,0,Not Graduate,No,2253,2033,360.0,1,Rural,Creditworthy
+2023-1001,LP002333,Male,No,0,Not Graduate,No,3844,0,360.0,1,Urban,Creditworthy
+2023-1001,LP002335,Female,Yes,0,Not Graduate,No,2149,3237,360.0,0,Semiurban,Loan Default
+2023-1001,LP002337,Female,No,0,Graduate,No,2995,0,360.0,1,Urban,Creditworthy
+2023-1001,LP002339,Male,Yes,0,Graduate,No,3887,1517,360.0,0,Semiurban,Creditworthy
+2023-1001,LP002341,Female,No,1,Graduate,No,2600,0,360.0,1,Urban,Creditworthy
+2023-1002,LP002342,Male,Yes,2,Graduate,Yes,1600,20000,360.0,1,Urban,Loan Default
+2023-1002,LP002344,Male,Yes,0,Graduate,No,3510,828,360.0,1,Semiurban,Creditworthy
+2023-1002,LP002345,Male,Yes,0,Graduate,No,1025,2773,360.0,1,Rural,Creditworthy
+2023-1002,LP002346,Male,Yes,0,Graduate,Yes,2539,1704,360.0,0,Rural,Loan Default
+2023-1002,LP002347,Male,Yes,0,Graduate,No,3246,1417,360.0,1,Semiurban,Creditworthy
+2023-1003,LP002348,Male,Yes,0,Graduate,No,5829,0,360.0,1,Rural,Creditworthy
+2023-1003,LP002354,Female,No,0,Not Graduate,No,2107,0,360.0,1,Semiurban,Creditworthy
+2023-1003,LP002355,Male,Yes,0,Graduate,No,3186,3145,180.0,0,Semiurban,Loan Default
+2023-1003,LP002357,Female,No,0,Not Graduate,No,2720,0,,0,Urban,Loan Default
+2023-1003,LP002358,Male,Yes,2,Graduate,Yes,5000,2166,360.0,1,Urban,Creditworthy
+2023-1004,LP002360,Male,Yes,0,Graduate,No,10000,0,360.0,1,Urban,Creditworthy
+2023-1004,LP002361,Male,Yes,0,Graduate,No,1820,1719,360.0,1,Urban,Creditworthy
+2023-1004,LP002362,Male,Yes,1,Graduate,No,7250,1667,,0,Urban,Loan Default
+2023-1004,LP002364,Male,Yes,0,Graduate,No,14880,0,360.0,1,Semiurban,Creditworthy
+2023-1004,LP002366,Male,Yes,0,Graduate,No,2666,4300,360.0,1,Rural,Creditworthy
+2023-1004,LP002367,Female,No,1,Not Graduate,No,4606,0,360.0,1,Rural,Loan Default
+2023-1005,LP002368,Male,Yes,2,Graduate,No,5935,0,360.0,1,Semiurban,Creditworthy
+2023-1005,LP002369,Male,Yes,0,Graduate,No,2920,16,360.0,1,Rural,Creditworthy
+2023-1005,LP002370,Male,No,0,Not Graduate,No,2717,0,180.0,1,Urban,Creditworthy
+2023-1005,LP002375,Male,Yes,0,Not Graduate,Yes,3943,0,360.0,1,Semiurban,Creditworthy
+2023-1005,LP002376,Male,No,0,Graduate,No,2925,0,180.0,1,Rural,Creditworthy
+2023-1006,LP002377,Female,No,1,Graduate,Yes,8624,0,360.0,1,Semiurban,Creditworthy
+2023-1006,LP002379,Male,No,0,Graduate,No,6500,0,360.0,0,Rural,Loan Default
+2023-1006,LP002383,Male,Yes,3+,Graduate,No,3242,437,480.0,0,Urban,Creditworthy
+2023-1006,LP002385,Male,Yes,0,Graduate,No,3863,0,300.0,1,Semiurban,Creditworthy
+2023-1006,LP002386,Male,No,0,Graduate,Yes,12876,0,360.0,1,Semiurban,Creditworthy
+2023-1006,LP002387,Male,Yes,0,Graduate,No,2425,2340,360.0,1,Semiurban,Creditworthy
+2023-1007,LP002389,Female,No,1,Graduate,No,4028,0,360.0,1,Semiurban,Creditworthy
+2023-1007,LP002390,Male,No,0,Graduate,No,3750,0,360.0,1,Urban,Creditworthy
+2023-1007,LP002393,Female,No,0,Graduate,No,10047,0,240.0,1,Semiurban,Creditworthy
+2023-1007,LP002394,Male,Yes,2,Graduate,No,4010,1025,360.0,1,Urban,Creditworthy
+2023-1007,LP002397,Female,Yes,1,Graduate,No,3719,1585,360.0,1,Urban,Creditworthy
+2023-1008,LP002398,Male,No,0,Graduate,No,1926,1851,360.0,1,Semiurban,Creditworthy
+2023-1008,LP002399,Male,No,0,Graduate,Yes,2858,0,360.0,0,Rural,Loan Default
+2023-1008,LP002400,Female,Yes,0,Graduate,No,3833,0,360.0,1,Rural,Creditworthy
+2023-1008,LP002401,Male,Yes,0,Graduate,No,2213,1125,360.0,1,Urban,Creditworthy
+2023-1008,LP002402,Male,Yes,0,Graduate,No,3333,4288,360.0,1,Urban,Creditworthy
+2023-1009,LP002403,Male,No,0,Graduate,Yes,10416,0,360.0,0,Urban,Loan Default
+2023-1009,LP002407,Female,Yes,0,Not Graduate,Yes,7142,0,360.0,1,Rural,Creditworthy
+2023-1009,LP002408,Male,No,0,Graduate,No,3660,5064,360.0,1,Semiurban,Creditworthy
+2023-1009,LP002409,Male,Yes,0,Graduate,No,7901,1833,360.0,1,Rural,Creditworthy
+2023-1009,LP002412,Male,Yes,0,Graduate,No,3007,3725,360.0,1,Rural,Creditworthy
+2023-1009,LP002415,Female,No,1,Graduate,No,1850,4583,360.0,0,Rural,Creditworthy
+2023-1010,LP002417,Male,Yes,3+,Not Graduate,No,2792,2619,360.0,1,Semiurban,Creditworthy
+2023-1010,LP002418,Male,No,3+,Not Graduate,No,4707,1993,360.0,1,Semiurban,Creditworthy
+2023-1010,LP002420,Male,Yes,0,Graduate,No,2982,1550,360.0,1,Semiurban,Creditworthy
+2023-1010,LP002422,Male,No,1,Graduate,No,37719,0,360.0,1,Semiurban,Creditworthy
+2023-1010,LP002424,Male,Yes,0,Graduate,No,7333,8333,300.0,0,Rural,Creditworthy
+2023-1011,LP002425,Male,No,0,Graduate,No,3417,738,360.0,0,Rural,Creditworthy
+2023-1011,LP002429,Male,Yes,1,Graduate,Yes,3466,1210,360.0,1,Rural,Creditworthy
+2023-1011,LP002433,Male,Yes,1,Graduate,No,18840,0,360.0,1,Rural,Creditworthy
+2023-1011,LP002434,Male,Yes,2,Not Graduate,No,4652,0,360.0,1,Rural,Creditworthy
+2023-1011,LP002435,Male,Yes,0,Graduate,Yes,3539,1376,360.0,1,Rural,Loan Default
+2023-1012,LP002440,Male,Yes,2,Graduate,No,2995,1120,360.0,1,Rural,Creditworthy
+2023-1012,LP002441,Male,No,0,Graduate,No,3579,3308,360.0,0,Semiurban,Creditworthy
+2023-1012,LP002442,Female,Yes,1,Not Graduate,No,3835,1400,480.0,0,Urban,Loan Default
+2023-1012,LP002443,Male,Yes,2,Graduate,No,3340,1710,360.0,0,Rural,Creditworthy
+2023-1012,LP002444,Male,No,1,Not Graduate,Yes,2769,1542,360.0,0,Semiurban,Loan Default
+2023-1013,LP002445,Female,No,1,Not Graduate,No,3854,3575,360.0,1,Rural,Creditworthy
+2023-1013,LP002446,Male,Yes,2,Not Graduate,No,2309,1255,360.0,0,Rural,Loan Default
+2023-1013,LP002447,Male,Yes,2,Not Graduate,No,1958,1456,300.0,0,Urban,Creditworthy
+2023-1013,LP002448,Male,Yes,0,Graduate,No,3948,1733,360.0,0,Rural,Creditworthy
+2023-1013,LP002449,Male,Yes,0,Graduate,No,2483,2466,180.0,0,Rural,Creditworthy
+2023-1014,LP002450,Male,Yes,2,Graduate,No,5833,750,360.0,0,Rural,Creditworthy
+2023-1014,LP002453,Male,No,0,Graduate,Yes,7085,0,360.0,1,Semiurban,Creditworthy
+2023-1014,LP002455,Male,Yes,2,Graduate,No,3859,0,360.0,1,Semiurban,Creditworthy
+2023-1014,LP002459,Male,Yes,0,Graduate,No,4301,0,360.0,1,Urban,Creditworthy
+2023-1014,LP002467,Male,Yes,0,Graduate,No,3708,2569,360.0,1,Urban,Loan Default
+2023-1014,LP002471,Male,No,0,Graduate,No,3508,0,360.0,1,Rural,Creditworthy
+2023-1015,LP002472,Male,No,2,Graduate,No,4354,0,360.0,1,Rural,Creditworthy
+2023-1015,LP002473,Male,Yes,0,Graduate,No,8334,0,360.0,1,Semiurban,Creditworthy
+2023-1015,LP002476,Female,Yes,3+,Not Graduate,No,1635,2444,360.0,1,Urban,Creditworthy
+2023-1015,LP002478,Male,Yes,0,Graduate,Yes,2083,4083,360.0,0,Semiurban,Creditworthy
+2023-1015,LP002482,Female,No,0,Graduate,Yes,3333,3916,360.0,1,Rural,Creditworthy
+2023-1015,LP002484,Male,Yes,3+,Graduate,No,7740,0,180.0,1,Urban,Creditworthy
+2023-1016,LP002485,Male,No,1,Graduate,No,24797,0,360.0,1,Semiurban,Creditworthy
+2023-1016,LP002487,Male,Yes,0,Graduate,No,3015,2188,360.0,1,Rural,Creditworthy
+2023-1016,LP002489,Female,No,1,Not Graduate,No,5191,0,360.0,1,Semiurban,Creditworthy
+2023-1016,LP002493,Male,No,0,Graduate,No,4166,0,360.0,0,Semiurban,Loan Default
+2023-1016,LP002494,Male,No,0,Graduate,No,6000,0,360.0,1,Rural,Creditworthy
+2023-1016,LP002495,Male,Yes,2,Graduate,No,5667,440,360.0,0,Semiurban,Creditworthy
+2023-1017,LP002496,Female,No,0,Graduate,No,3500,0,360.0,0,Semiurban,Loan Default
+2023-1017,LP002500,Male,Yes,3+,Not Graduate,No,2947,1664,180.0,0,Urban,Loan Default
+2023-1017,LP002501,Male,Yes,0,Graduate,No,16692,0,360.0,1,Semiurban,Creditworthy
+2023-1017,LP002502,Female,Yes,2,Not Graduate,No,210,2917,360.0,1,Semiurban,Creditworthy
+2023-1017,LP002505,Male,Yes,0,Graduate,No,4333,2451,360.0,1,Urban,Creditworthy
+2023-1018,LP002515,Male,Yes,1,Graduate,Yes,3450,2079,360.0,1,Semiurban,Creditworthy
+2023-1018,LP002517,Male,Yes,1,Not Graduate,No,2653,1500,180.0,0,Rural,Loan Default
+2023-1018,LP002519,Male,Yes,3+,Graduate,No,4691,0,360.0,1,Semiurban,Creditworthy
+2023-1018,LP002522,Female,No,0,Graduate,Yes,2500,0,360.0,0,Urban,Creditworthy
+2023-1018,LP002523,Male,Yes,3+,Graduate,No,2773,1497,360.0,1,Semiurban,Creditworthy
+2023-1019,LP002524,Male,No,2,Graduate,No,5532,4648,360.0,1,Rural,Creditworthy
+2023-1019,LP002527,Male,Yes,2,Graduate,Yes,16525,1014,360.0,1,Rural,Creditworthy
+2023-1019,LP002529,Male,Yes,2,Graduate,No,6700,1750,300.0,1,Semiurban,Creditworthy
+2023-1019,LP002530,Male,Yes,2,Graduate,No,2873,1872,360.0,0,Semiurban,Creditworthy
+2023-1019,LP002531,Male,Yes,1,Graduate,Yes,16667,2250,360.0,1,Semiurban,Creditworthy
+2023-1019,LP002533,Male,Yes,2,Graduate,No,2947,1603,360.0,1,Urban,Loan Default
+2023-1020,LP002534,Female,No,0,Not Graduate,No,4350,0,360.0,1,Rural,Creditworthy
+2023-1020,LP002536,Male,Yes,3+,Not Graduate,No,3095,0,360.0,1,Rural,Creditworthy
+2023-1020,LP002537,Male,Yes,0,Graduate,No,2083,3150,360.0,1,Semiurban,Creditworthy
+2023-1020,LP002541,Male,Yes,0,Graduate,No,10833,0,360.0,1,Semiurban,Creditworthy
+2023-1020,LP002542,Male,Yes,0,Graduate,Yes,6500,0,360.0,1,Urban,Creditworthy
+2023-1021,LP002543,Male,Yes,2,Graduate,No,8333,0,360.0,1,Semiurban,Creditworthy
+2023-1021,LP002544,Male,Yes,1,Not Graduate,No,1958,2436,360.0,1,Rural,Creditworthy
+2023-1021,LP002545,Male,No,2,Graduate,No,3547,0,360.0,0,Rural,Loan Default
+2023-1021,LP002547,Male,Yes,1,Graduate,No,18333,0,360.0,1,Urban,Loan Default
+2023-1021,LP002550,Female,No,0,Graduate,No,5769,0,180.0,1,Semiurban,Creditworthy
+2023-1022,LP002551,Male,Yes,3+,Not Graduate,Yes,3634,910,360.0,0,Semiurban,Loan Default
+2023-1022,LP002553,Female,No,0,Graduate,No,29167,0,360.0,1,Semiurban,Creditworthy
+2023-1022,LP002554,Male,No,0,Graduate,No,2166,2057,360.0,1,Semiurban,Creditworthy
+2023-1022,LP002555,Male,Yes,2,Graduate,Yes,4583,2083,360.0,1,Semiurban,Creditworthy
+2023-1022,LP002556,Male,No,0,Graduate,No,2435,0,360.0,1,Urban,Loan Default
+2023-1023,LP002560,Male,No,0,Not Graduate,No,2699,2785,360.0,0,Semiurban,Creditworthy
+2023-1023,LP002561,Male,Yes,0,Graduate,No,5000,0,360.0,1,Rural,Creditworthy
+2023-1023,LP002562,Male,Yes,1,Not Graduate,No,5333,1131,360.0,0,Urban,Creditworthy
+2023-1023,LP002566,Female,No,0,Graduate,No,5530,0,360.0,0,Urban,Creditworthy
+2023-1023,LP002568,Male,No,0,Not Graduate,No,9000,0,360.0,1,Rural,Creditworthy
+2023-1024,LP002570,Female,Yes,2,Graduate,No,10000,11666,360.0,1,Urban,Creditworthy
+2023-1024,LP002571,Male,No,0,Not Graduate,No,3691,0,360.0,1,Rural,Creditworthy
+2023-1024,LP002572,Male,Yes,1,Graduate,Yes,8750,0,360.0,1,Urban,Creditworthy
+2023-1024,LP002581,Male,Yes,0,Not Graduate,No,2157,2730,360.0,0,Rural,Creditworthy
+2023-1024,LP002582,Female,No,0,Not Graduate,Yes,17263,0,360.0,1,Semiurban,Creditworthy
+2023-1024,LP002584,Male,No,0,Graduate,Yes,1972,4347,360.0,1,Rural,Creditworthy
+2023-1025,LP002585,Male,Yes,0,Graduate,No,3597,2157,360.0,0,Rural,Creditworthy
+2023-1025,LP002586,Female,Yes,1,Graduate,No,3326,913,84.0,1,Semiurban,Creditworthy
+2023-1025,LP002587,Male,Yes,0,Not Graduate,No,2600,1700,360.0,1,Rural,Creditworthy
+2023-1025,LP002588,Male,Yes,0,Graduate,No,4625,2857,12.0,0,Urban,Creditworthy
+2023-1025,LP002592,Male,No,0,Graduate,No,4983,0,360.0,1,Urban,Creditworthy
+2023-1026,LP002593,Male,Yes,1,Graduate,No,8333,4000,360.0,1,Urban,Creditworthy
+2023-1026,LP002599,Male,Yes,0,Graduate,No,3667,2000,360.0,1,Semiurban,Creditworthy
+2023-1026,LP002600,Male,Yes,1,Graduate,Yes,2895,0,360.0,1,Semiurban,Creditworthy
+2023-1026,LP002602,Male,No,0,Graduate,No,6283,4416,360.0,0,Rural,Loan Default
+2023-1026,LP002603,Female,No,0,Graduate,No,645,3683,480.0,1,Rural,Creditworthy
+2023-1026,LP002604,Male,Yes,2,Graduate,No,3166,2833,360.0,1,Urban,Creditworthy
+2023-1027,LP002605,Male,No,0,Not Graduate,No,3271,0,360.0,1,Rural,Creditworthy
+2023-1027,LP002606,Female,No,0,Graduate,No,3159,0,360.0,1,Semiurban,Creditworthy
+2023-1027,LP002609,Female,Yes,0,Graduate,No,2241,2000,360.0,0,Urban,Loan Default
+2023-1027,LP002610,Male,Yes,1,Not Graduate,Yes,1792,2565,360.0,1,Urban,Creditworthy
+2023-1027,LP002612,Female,Yes,0,Graduate,No,2666,0,480.0,1,Semiurban,Creditworthy
+2023-1028,LP002614,Female,No,0,Graduate,No,6478,0,360.0,1,Semiurban,Creditworthy
+2023-1028,LP002615,Male,Yes,2,Graduate,No,4865,5624,360.0,1,Semiurban,Creditworthy
+2023-1028,LP002618,Male,Yes,1,Not Graduate,No,4050,5302,360.0,0,Rural,Loan Default
+2023-1028,LP002619,Male,Yes,0,Not Graduate,No,3814,1483,300.0,1,Semiurban,Creditworthy
+2023-1028,LP002622,Male,Yes,2,Graduate,No,3510,4416,360.0,1,Rural,Creditworthy
+2023-1029,LP002624,Male,Yes,0,Graduate,No,20833,6667,360.0,0,Urban,Creditworthy
+2023-1029,LP002625,Female,No,0,Graduate,No,3583,0,360.0,1,Urban,Creditworthy
+2023-1029,LP002626,Male,Yes,0,Graduate,Yes,2479,3013,360.0,1,Urban,Creditworthy
+2023-1029,LP002630,Male,No,0,Not Graduate,Yes,3808,0,360.0,1,Rural,Creditworthy
+2023-1029,LP002634,Female,No,1,Graduate,No,13262,0,360.0,1,Urban,Creditworthy
+2023-1029,LP002635,Female,Yes,2,Not Graduate,No,3729,0,360.0,1,Semiurban,Creditworthy
+2023-1030,LP002637,Male,No,0,Not Graduate,No,3598,1287,360.0,1,Rural,Loan Default
+2023-1030,LP002639,Male,Yes,2,Graduate,No,4120,0,360.0,1,Rural,Creditworthy
+2023-1030,LP002640,Male,Yes,1,Graduate,No,6065,2004,360.0,1,Semiurban,Creditworthy
+2023-1030,LP002643,Male,Yes,2,Graduate,No,3283,2035,360.0,1,Urban,Creditworthy
+2023-1030,LP002644,Male,Yes,1,Graduate,Yes,7500,0,360.0,1,Urban,Creditworthy
+2023-1031,LP002648,Male,Yes,0,Graduate,No,2130,6666,180.0,1,Semiurban,Loan Default
+2023-1031,LP002651,Male,Yes,1,Graduate,Yes,6300,0,360.0,0,Urban,Loan Default
+2023-1031,LP002652,Male,No,0,Graduate,No,5815,3666,360.0,1,Rural,Loan Default
+2023-1031,LP002654,Female,No,0,Graduate,Yes,14987,0,360.0,1,Rural,Creditworthy
+2023-1031,LP002657,Male,Yes,1,Not Graduate,Yes,570,2125,360.0,1,Rural,Creditworthy
+2023-1031,LP002659,Male,Yes,3+,Graduate,No,3466,3428,360.0,1,Rural,Creditworthy
+2023-1031,LP002670,Female,Yes,2,Graduate,No,2031,1632,480.0,1,Semiurban,Creditworthy
+2023-1101,LP002682,Male,Yes,0,Not Graduate,No,3074,1800,360.0,0,Semiurban,Loan Default
+2023-1101,LP002683,Male,No,0,Graduate,No,4683,1915,360.0,1,Semiurban,Loan Default
+2023-1101,LP002684,Female,No,0,Not Graduate,No,3400,0,360.0,1,Rural,Loan Default
+2023-1101,LP002689,Male,Yes,2,Not Graduate,No,2192,1742,360.0,1,Semiurban,Creditworthy
+2023-1101,LP002690,Male,No,0,Graduate,No,2500,0,360.0,1,Semiurban,Creditworthy
+2023-1102,LP002692,Male,Yes,3+,Graduate,Yes,5677,1424,360.0,1,Rural,Creditworthy
+2023-1102,LP002693,Male,Yes,2,Graduate,Yes,7948,7166,360.0,1,Rural,Creditworthy
+2023-1102,LP002697,Male,No,0,Graduate,No,4680,2087,360.0,1,Semiurban,Loan Default
+2023-1102,LP002699,Male,Yes,2,Graduate,Yes,17500,0,360.0,1,Rural,Creditworthy
+2023-1102,LP002705,Male,Yes,0,Graduate,No,3775,0,360.0,1,Semiurban,Creditworthy
+2023-1103,LP002706,Male,Yes,1,Not Graduate,No,5285,1430,360.0,0,Semiurban,Creditworthy
+2023-1103,LP002711,Male,Yes,0,Graduate,No,2600,700,360.0,1,Semiurban,Creditworthy
+2023-1103,LP002712,Male,No,2,Not Graduate,No,2733,1083,360.0,0,Semiurban,Loan Default
+2023-1103,LP002714,Male,No,1,Not Graduate,No,2679,1302,360.0,1,Semiurban,Creditworthy
+2023-1103,LP002716,Male,No,0,Not Graduate,No,6783,0,360.0,1,Semiurban,Creditworthy
+2023-1104,LP002717,Male,Yes,0,Graduate,No,1025,5500,360.0,0,Rural,Creditworthy
+2023-1104,LP002720,Male,Yes,3+,Graduate,No,4281,0,360.0,1,Urban,Creditworthy
+2023-1104,LP002721,Male,Yes,2,Graduate,Yes,7500,0,360.0,1,Rural,Creditworthy
+2023-1104,LP002723,Male,No,2,Graduate,No,3588,0,360.0,0,Rural,Loan Default
+2023-1104,LP002729,Male,No,1,Graduate,No,11250,0,360.0,0,Semiurban,Loan Default
+2023-1104,LP002731,Female,No,0,Not Graduate,Yes,18165,0,360.0,1,Urban,Creditworthy
+2023-1105,LP002732,Male,No,0,Not Graduate,Yes,2550,2042,360.0,1,Rural,Creditworthy
+2023-1105,LP002734,Male,Yes,0,Graduate,No,6133,3906,360.0,1,Urban,Creditworthy
+2023-1105,LP002735,Male,Yes,2,Not Graduate,No,3859,0,360.0,1,Rural,Creditworthy
+2023-1105,LP002738,Male,No,2,Graduate,No,3617,0,360.0,1,Semiurban,Creditworthy
+2023-1105,LP002739,Male,Yes,0,Not Graduate,No,2917,536,360.0,1,Rural,Loan Default
+2023-1106,LP002740,Male,Yes,3+,Graduate,No,6417,0,180.0,1,Rural,Creditworthy
+2023-1106,LP002741,Female,Yes,1,Graduate,No,4608,2845,180.0,1,Semiurban,Creditworthy
+2023-1106,LP002743,Female,No,0,Graduate,No,2138,0,360.0,0,Semiurban,Loan Default
+2023-1106,LP002744,Male,Yes,1,Graduate,No,6825,0,360.0,1,Rural,Creditworthy
+2023-1106,LP002745,Male,Yes,0,Graduate,No,3708,4700,360.0,1,Semiurban,Creditworthy
+2023-1106,LP002746,Male,No,0,Graduate,No,5314,0,360.0,1,Urban,Creditworthy
+2023-1107,LP002747,Female,No,3+,Graduate,No,2366,5272,360.0,0,Rural,Loan Default
+2023-1107,LP002753,Female,No,1,Graduate,No,3652,0,360.0,1,Semiurban,Creditworthy
+2023-1107,LP002754,Male,No,0,Graduate,No,2066,2108,84.0,1,Urban,Creditworthy
+2023-1107,LP002755,Male,Yes,1,Not Graduate,No,2239,2524,360.0,1,Urban,Creditworthy
+2023-1107,LP002757,Female,Yes,0,Not Graduate,No,3017,663,360.0,0,Semiurban,Creditworthy
+2023-1108,LP002759,Male,Yes,2,Graduate,No,5000,0,360.0,1,Rural,Creditworthy
+2023-1108,LP002760,Female,No,0,Graduate,No,3767,0,300.0,1,Urban,Creditworthy
+2023-1108,LP002766,Female,Yes,0,Graduate,No,7859,879,180.0,1,Semiurban,Creditworthy
+2023-1108,LP002767,Male,Yes,0,Graduate,No,2768,1950,360.0,1,Rural,Creditworthy
+2023-1108,LP002768,Male,No,0,Not Graduate,No,3358,0,36.0,1,Semiurban,Loan Default
+2023-1109,LP002769,Female,Yes,0,Graduate,No,4283,0,360.0,1,Rural,Creditworthy
+2023-1109,LP002772,Male,No,0,Graduate,No,2526,1783,360.0,1,Rural,Creditworthy
+2023-1109,LP002774,Male,Yes,0,Not Graduate,No,1700,2900,360.0,0,Urban,Loan Default
+2023-1109,LP002775,Female,No,0,Not Graduate,No,4768,0,360.0,1,Rural,Creditworthy
+2023-1109,LP002776,Female,No,0,Graduate,No,5000,0,360.0,0,Semiurban,Loan Default
+2023-1109,LP002777,Male,Yes,0,Graduate,No,2785,2016,360.0,1,Rural,Creditworthy
+2023-1110,LP002778,Male,Yes,2,Graduate,Yes,6633,0,360.0,0,Rural,Loan Default
+2023-1110,LP002781,Male,No,0,Graduate,No,3083,2738,360.0,1,Urban,Creditworthy
+2023-1110,LP002782,Male,Yes,1,Graduate,No,2667,1542,360.0,1,Rural,Creditworthy
+2023-1110,LP002784,Male,Yes,1,Not Graduate,No,2492,2375,360.0,1,Rural,Creditworthy
+2023-1110,LP002785,Male,Yes,1,Graduate,No,3333,3250,360.0,1,Urban,Creditworthy
+2023-1111,LP002786,Female,Yes,0,Not Graduate,No,1647,1762,360.0,1,Urban,Creditworthy
+2023-1111,LP002788,Male,Yes,0,Not Graduate,No,2454,2333,360.0,0,Urban,Loan Default
+2023-1111,LP002789,Male,Yes,0,Graduate,No,3593,4266,180.0,0,Rural,Loan Default
+2023-1111,LP002790,Male,Yes,3+,Graduate,No,3400,0,120.0,1,Urban,Creditworthy
+2023-1111,LP002791,Male,No,1,Graduate,Yes,16000,5000,360.0,1,Semiurban,Creditworthy
+2023-1112,LP002792,Male,Yes,1,Graduate,No,5468,1032,360.0,1,Semiurban,Creditworthy
+2023-1112,LP002793,Male,Yes,0,Graduate,No,5333,0,360.0,1,Rural,Creditworthy
+2023-1112,LP002794,Female,No,0,Graduate,No,2667,1625,360.0,0,Urban,Creditworthy
+2023-1112,LP002795,Male,Yes,3+,Graduate,Yes,10139,0,360.0,1,Semiurban,Creditworthy
+2023-1112,LP002798,Male,Yes,0,Graduate,No,3887,2669,360.0,1,Semiurban,Creditworthy
+2023-1113,LP002802,Male,No,0,Graduate,No,2875,2416,6.0,0,Semiurban,Creditworthy
+2023-1113,LP002803,Male,Yes,1,Not Graduate,Yes,2600,618,360.0,1,Semiurban,Creditworthy
+2023-1113,LP002804,Female,Yes,0,Graduate,No,4180,2306,360.0,1,Semiurban,Creditworthy
+2023-1113,LP002805,Male,Yes,2,Graduate,No,5041,700,360.0,1,Urban,Creditworthy
+2023-1113,LP002806,Male,Yes,3+,Graduate,Yes,6958,1411,360.0,1,Rural,Creditworthy
+2023-1114,LP002807,Male,Yes,2,Not Graduate,No,3675,242,360.0,1,Semiurban,Creditworthy
+2023-1114,LP002813,Female,Yes,1,Graduate,Yes,19484,0,360.0,1,Semiurban,Creditworthy
+2023-1114,LP002816,Male,Yes,1,Graduate,No,3500,1658,360.0,0,Semiurban,Creditworthy
+2023-1114,LP002820,Male,Yes,0,Graduate,No,5923,2054,360.0,1,Rural,Creditworthy
+2023-1114,LP002821,Male,No,0,Not Graduate,Yes,5800,0,360.0,1,Semiurban,Creditworthy
+2023-1114,LP002823,Male,Yes,0,Graduate,No,5509,0,360.0,1,Rural,Creditworthy
+2023-1115,LP002825,Male,Yes,3+,Graduate,No,9699,0,360.0,1,Urban,Creditworthy
+2023-1115,LP002826,Female,Yes,1,Not Graduate,No,3621,2717,360.0,1,Urban,Creditworthy
+2023-1115,LP002832,Male,Yes,2,Graduate,No,8799,0,360.0,0,Urban,Creditworthy
+2023-1115,LP002833,Male,Yes,0,Not Graduate,No,4467,0,360.0,0,Rural,Creditworthy
+2023-1115,LP002836,Male,No,0,Graduate,No,3333,0,360.0,1,Urban,Creditworthy
+2023-1115,LP002837,Male,Yes,3+,Graduate,No,3400,2500,360.0,0,Rural,Loan Default
+2023-1116,LP002840,Female,No,0,Graduate,No,2378,0,360.0,1,Urban,Creditworthy
+2023-1116,LP002841,Male,Yes,0,Graduate,No,3166,2064,360.0,0,Urban,Creditworthy
+2023-1116,LP002842,Male,Yes,1,Graduate,No,3417,1750,360.0,1,Urban,Creditworthy
+2023-1116,LP002843,Female,Yes,0,Graduate,No,4709,0,360.0,1,Semiurban,Creditworthy
+2023-1116,LP002847,Male,Yes,0,Graduate,No,5116,1451,360.0,0,Urban,Creditworthy
+2023-1116,LP002849,Male,Yes,0,Graduate,No,1516,1951,360.0,1,Semiurban,Creditworthy
+2023-1117,LP002850,Male,No,2,Graduate,No,2400,0,360.0,1,Urban,Creditworthy
+2023-1117,LP002853,Female,No,0,Not Graduate,No,3015,2000,360.0,0,Urban,Creditworthy
+2023-1117,LP002855,Male,Yes,2,Graduate,No,16666,0,360.0,1,Urban,Creditworthy
+2023-1117,LP002856,Male,Yes,0,Graduate,No,2292,1558,360.0,1,Urban,Creditworthy
+2023-1117,LP002857,Male,Yes,1,Graduate,Yes,2360,3355,240.0,1,Rural,Creditworthy
+2023-1118,LP002858,Female,No,0,Graduate,No,4333,2333,360.0,0,Rural,Loan Default
+2023-1118,LP002860,Male,Yes,0,Graduate,Yes,2623,4831,180.0,1,Semiurban,Creditworthy
+2023-1118,LP002862,Male,Yes,2,Not Graduate,No,6125,1625,480.0,1,Semiurban,Loan Default
+2023-1118,LP002863,Male,Yes,3+,Graduate,No,6406,0,360.0,1,Semiurban,Loan Default
+2023-1118,LP002867,Male,No,0,Graduate,Yes,3972,4275,360.0,1,Rural,Creditworthy
+2023-1119,LP002868,Male,Yes,2,Graduate,No,3159,461,84.0,1,Urban,Creditworthy
+2023-1119,LP002869,Male,Yes,3+,Not Graduate,No,3522,0,180.0,1,Rural,Creditworthy
+2023-1119,LP002870,Male,Yes,1,Graduate,No,4700,0,360.0,1,Urban,Creditworthy
+2023-1119,LP002872,Male,Yes,0,Graduate,No,3087,2210,360.0,0,Semiurban,Creditworthy
+2023-1119,LP002874,Male,No,0,Graduate,No,3229,2739,360.0,1,Urban,Creditworthy
+2023-1119,LP002876,Male,No,0,Graduate,No,6858,0,360.0,1,Rural,Creditworthy
+2023-1120,LP002877,Male,Yes,1,Graduate,No,1782,2232,360.0,1,Rural,Creditworthy
+2023-1120,LP002878,Male,Yes,3+,Graduate,No,8334,0,360.0,1,Urban,Creditworthy
+2023-1120,LP002879,Male,Yes,0,Graduate,No,3391,1966,360.0,0,Rural,Creditworthy
+2023-1120,LP002885,Male,No,0,Not Graduate,No,2868,0,360.0,1,Urban,Creditworthy
+2023-1120,LP002888,Male,No,0,Graduate,Yes,3182,2917,360.0,1,Urban,Creditworthy
+2023-1121,LP002890,Male,Yes,2,Not Graduate,No,3418,1380,360.0,1,Urban,Creditworthy
+2023-1121,LP002891,Male,Yes,0,Graduate,Yes,2500,296,300.0,1,Rural,Creditworthy
+2023-1121,LP002892,Male,Yes,2,Graduate,No,6540,0,360.0,1,Semiurban,Creditworthy
+2023-1121,LP002893,Male,No,0,Graduate,No,1836,33837,360.0,1,Urban,Loan Default
+2023-1121,LP002894,Female,Yes,0,Graduate,No,3166,0,360.0,1,Semiurban,Creditworthy
+2023-1122,LP002898,Male,Yes,1,Graduate,No,1880,0,360.0,0,Rural,Creditworthy
+2023-1122,LP002899,Male,Yes,2,Graduate,No,8667,0,360.0,1,Rural,Creditworthy
+2023-1122,LP002901,Male,No,0,Graduate,No,2283,15000,360.0,0,Rural,Loan Default
+2023-1122,LP002907,Male,Yes,0,Graduate,No,5817,910,360.0,1,Urban,Creditworthy
+2023-1122,LP002911,Male,Yes,1,Graduate,No,2787,1917,360.0,0,Rural,Loan Default
+2023-1123,LP002912,Male,Yes,1,Graduate,No,4283,3000,84.0,1,Rural,Loan Default
+2023-1123,LP002916,Male,Yes,0,Graduate,No,2297,1522,360.0,1,Urban,Creditworthy
+2023-1123,LP002917,Female,No,0,Not Graduate,No,2165,0,360.0,1,Semiurban,Creditworthy
+2023-1123,LP002920,Male,Yes,0,Graduate,No,5119,3769,360.0,1,Rural,Creditworthy
+2023-1123,LP002921,Male,Yes,3+,Not Graduate,No,5316,187,180.0,0,Semiurban,Loan Default
+2023-1124,LP002925,Female,No,0,Graduate,No,4750,0,360.0,1,Semiurban,Creditworthy
+2023-1124,LP002926,Male,Yes,2,Graduate,Yes,2726,0,360.0,0,Semiurban,Loan Default
+2023-1124,LP002928,Male,Yes,0,Graduate,No,3000,3416,180.0,1,Semiurban,Creditworthy
+2023-1124,LP002931,Male,Yes,2,Graduate,Yes,6000,0,240.0,1,Semiurban,Loan Default
+2023-1124,LP002932,Male,Yes,3+,Graduate,No,7603,1213,360.0,1,Urban,Creditworthy
+2023-1124,LP002933,Female,No,3+,Graduate,Yes,9357,0,360.0,1,Semiurban,Creditworthy
+2023-1125,LP002935,Male,Yes,1,Graduate,No,3791,1936,360.0,1,Urban,Creditworthy
+2023-1125,LP002936,Male,Yes,0,Graduate,No,3859,3300,180.0,1,Rural,Creditworthy
+2023-1125,LP002938,Male,Yes,0,Graduate,Yes,16120,0,360.0,1,Urban,Creditworthy
+2023-1125,LP002940,Male,No,0,Not Graduate,No,3833,0,360.0,1,Rural,Creditworthy
+2023-1125,LP002941,Male,Yes,2,Not Graduate,Yes,6383,1000,360.0,1,Rural,Loan Default
+2023-1126,LP002943,Male,No,0,Graduate,No,2987,0,360.0,0,Semiurban,Loan Default
+2023-1126,LP002945,Male,Yes,0,Graduate,Yes,9963,0,360.0,1,Rural,Creditworthy
+2023-1126,LP002948,Male,Yes,2,Graduate,No,5780,0,360.0,1,Urban,Creditworthy
+2023-1126,LP002949,Female,No,3+,Graduate,No,416,41667,180.0,0,Urban,Loan Default
+2023-1126,LP002950,Male,Yes,0,Not Graduate,Yes,2894,2792,360.0,1,Rural,Creditworthy
+2023-1126,LP002952,Male,No,0,Graduate,No,2500,0,360.0,1,Urban,Creditworthy
+2023-1127,LP002953,Male,Yes,3+,Graduate,No,5703,0,360.0,1,Urban,Creditworthy
+2023-1127,LP002954,Male,Yes,2,Not Graduate,No,3132,0,360.0,0,Rural,Creditworthy
+2023-1127,LP002958,Male,No,0,Graduate,No,3676,4301,360.0,1,Rural,Creditworthy
+2023-1127,LP002959,Female,Yes,1,Graduate,No,12000,0,360.0,1,Semiurban,Creditworthy
+2023-1127,LP002960,Male,Yes,0,Not Graduate,No,2400,3800,180.0,1,Urban,Creditworthy
+2023-1128,LP002961,Male,Yes,1,Graduate,No,3400,2500,360.0,1,Semiurban,Creditworthy
+2023-1128,LP002962,Male,No,0,Graduate,No,4000,2667,360.0,1,Semiurban,Creditworthy
+2023-1128,LP002964,Male,Yes,2,Not Graduate,No,3987,1411,360.0,1,Rural,Creditworthy
+2023-1128,LP002965,Female,Yes,0,Graduate,No,8550,4255,360.0,0,Urban,Creditworthy
+2023-1128,LP002969,Male,Yes,1,Graduate,No,2269,2167,360.0,1,Semiurban,Creditworthy
+2023-1129,LP002971,Male,Yes,3+,Not Graduate,Yes,4009,1777,360.0,1,Urban,Creditworthy
+2023-1129,LP002974,Male,Yes,0,Graduate,No,3232,1950,360.0,1,Rural,Creditworthy
+2023-1129,LP002975,Male,Yes,0,Graduate,No,4158,709,360.0,1,Urban,Creditworthy
+2023-1129,LP002978,Female,No,0,Graduate,No,2900,0,360.0,1,Rural,Creditworthy
+2023-1129,LP002979,Male,Yes,3+,Graduate,No,4106,0,180.0,1,Rural,Creditworthy
+2023-1129,LP002980,Male,No,0,Graduate,No,3250,1993,360.0,0,Semiurban,Creditworthy
+2023-1130,LP002983,Male,Yes,1,Graduate,No,8072,240,360.0,1,Urban,Creditworthy
+2023-1130,LP002984,Male,Yes,2,Graduate,No,7583,0,360.0,1,Urban,Creditworthy
+2023-1130,LP002986,Male,Yes,0,Graduate,No,5000,2393,360.0,1,Rural,Creditworthy
+2023-1130,LP002989,Male,No,0,Graduate,Yes,9200,0,180.0,1,Rural,Creditworthy
+2023-1130,LP002990,Female,No,0,Graduate,Yes,4583,0,360.0,0,Semiurban,Loan Default
